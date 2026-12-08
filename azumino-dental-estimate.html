@@ -18,8 +18,8 @@
   .mode-btn { padding: 5px 16px; border: none; border-radius: 18px; font-size: 12px; font-weight: 600; cursor: pointer; background: transparent; color: rgba(255,255,255,0.7); font-family: inherit; transition: 0.2s; }
   .mode-btn.active { background: #fff; color: #3a9e8f; }
 
-  .header-actions { display: flex; gap: 8px; margin-top: 10px; justify-content: center; }
-  .header-actions button { padding: 7px 14px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.3); background: rgba(255,255,255,0.15); color: #fff; font-size: 12px; font-weight: 600; cursor: pointer; font-family: inherit; }
+  .header-actions { display: flex; gap: 6px; margin-top: 10px; justify-content: center; flex-wrap: wrap; }
+  .header-actions button { white-space: nowrap; padding: 7px 10px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.3); background: rgba(255,255,255,0.15); color: #fff; font-size: 12px; font-weight: 600; cursor: pointer; font-family: inherit; }
   .header-actions button:hover { background: rgba(255,255,255,0.25); }
 
   .tabs { display: flex; background: #fff; border-bottom: 2px solid #e2e8f0; }
@@ -106,6 +106,36 @@
   .compare-table .col-gold { background: rgba(109,196,181,0.06); }
   .compare-table .col-silver { background: rgba(200,216,224,0.06); }
 
+  /* 歯から選ぶ */
+  .pick-card { background: #fff; border-radius: 10px; padding: 12px; border: 1px solid #a3ddd4; margin-bottom: 12px; }
+  .pick-card h4 { margin: 0 0 2px; font-size: 14px; color: #2a8a7d; text-align: center; }
+  .pick-panel { margin-top: 10px; padding: 10px; background: #f0fbf9; border: 1px solid #6dc4b5; border-radius: 8px; }
+  .pick-group { font-size: 11px; font-weight: 700; color: #64748b; margin: 8px 0 4px; }
+  .pick-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5px; }
+  .pick-btn { display: flex; flex-direction: column; align-items: flex-start; gap: 1px; padding: 7px 9px; background: #fff; border: 1px solid #e2e8f0; border-radius: 8px; cursor: pointer; font-size: 12px; text-align: left; color: #1e293b; font-family: inherit; line-height: 1.35; }
+  .pick-btn .p { font-size: 11px; font-weight: 600; color: #2a8a7d; }
+  .pick-btn.on { border: 2px solid #4aad9e; background: #d1f5ee; font-weight: 600; }
+  .pick-core { display: flex; align-items: center; gap: 8px; margin-top: 8px; padding: 8px 10px; background: #fffbeb; border: 1px solid #fde68a; border-radius: 8px; font-size: 13px; cursor: pointer; }
+  .pick-core.on { background: #fef3c7; border: 2px solid #f59e0b; }
+  .copy-row { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; margin: -4px 0 12px; font-size: 12px; color: #64748b; }
+  .copy-row button { padding: 5px 10px; border: 1px solid #a3ddd4; background: #f2fbf9; color: #2a7d72; border-radius: 6px; font-size: 12px; font-weight: 600; cursor: pointer; font-family: inherit; }
+  .perday-bar { background: linear-gradient(135deg, #f5f3ff 0%, #ede9fe 100%); border: 1px solid #ddd6fe; border-radius: 10px; padding: 10px 14px; margin-bottom: 16px; }
+  .perday-bar .yb { padding: 4px 9px; border-radius: 6px; border: 1px solid #ddd6fe; background: #fff; color: #6d28d9; font-size: 12px; font-weight: 600; cursor: pointer; font-family: inherit; }
+  .perday-bar .yb.active { background: #8b5cf6; border-color: #8b5cf6; color: #fff; }
+  .jika-input { width: 96px; padding: 4px 6px; border: 1px solid #f59e0b; border-radius: 6px; font-size: 13px; text-align: right; font-family: inherit; background: #fffbeb; }
+  .compare-table tr.compare-perday td { background: #f5f3ff; }
+
+  .opt-card { background: #fff; border-radius: 10px; padding: 12px 14px; border: 1px dashed #a3ddd4; margin-bottom: 12px; }
+  .opt-card h4 { margin: 0 0 8px; font-size: 13px; color: #2a8a7d; }
+  .opt-chip { display: inline-flex; align-items: center; gap: 6px; padding: 6px 10px; margin: 0 6px 6px 0; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 13px; color: #475569; cursor: pointer; background: #f8fafc; }
+  .opt-chip.on { border-color: #6dc4b5; background: #f2fbf9; color: #2a7d72; font-weight: 600; }
+  .opt-chip input { width: 16px; height: 16px; accent-color: #4aad9e; }
+
+  /* 部位チェック */
+  .tooth-ok { display: inline-block; font-size: 11px; color: #166534; background: #dcfce7; border-radius: 4px; padding: 1px 6px; margin-top: 3px; }
+  .tooth-ng { display: inline-block; font-size: 11px; color: #9a3412; background: #ffedd5; border-radius: 4px; padding: 1px 6px; margin-top: 3px; font-weight: 600; }
+  .tooth-warn { background: #fff7ed; border: 1px solid #fed7aa; border-radius: 10px; padding: 12px 14px; margin-bottom: 12px; font-size: 13px; color: #9a3412; }
+
   /* デンタルローン */
   .loan-bar { background: linear-gradient(135deg, #fff5f6 0%, #ffe9ec 100%); border-radius: 10px; padding: 12px 16px; margin-bottom: 16px; border: 1px solid #fbcfd6; cursor: pointer; }
   .loan-card { background: linear-gradient(135deg, #fff5f6 0%, #ffe9ec 100%); border: 1px solid #fbcfd6; border-radius: 10px; padding: 14px 16px; margin-bottom: 12px; }
@@ -158,54 +188,61 @@
   .plan-diff-row .r span { display: block; font-size: 11px; color: #64748b; }
 
   /* ===== 印刷専用 ===== */
-  #print-estimate { display: none; }
+  #print-estimate { display: none; width: 688px; margin: 0 auto; font-family: 'Hiragino Mincho ProN', 'Yu Mincho', 'MS PMincho', serif; color: #1a1a1a; font-size: 11px; }
+  #print-fit { width: 688px; }
+  /* 印刷用レイアウト（#print-estimate の中だけに効く） */
+  .pe-title { text-align: center; font-size: 22px; font-weight: 700; letter-spacing: 6px; margin-bottom: 6px; border-bottom: 3px double #1a1a1a; padding-bottom: 10px; }
+  .pe-subtitle { text-align: center; font-size: 11px; color: #666; margin-bottom: 14px; }
+  .pe-meta { display: flex; justify-content: space-between; margin-bottom: 14px; align-items: flex-end; }
+  .pe-patient { font-size: 18px; font-weight: 700; border-bottom: 1px solid #1a1a1a; padding-bottom: 2px; min-width: 200px; }
+  .pe-info-right { text-align: right; font-size: 11px; line-height: 1.8; }
+  .pe-info-right span { border-bottom: 1px solid #ccc; padding-bottom: 1px; }
+  .pe-total-box { background: #f0f8f6; border: 2px solid #3a9e8f; border-radius: 6px; padding: 10px 16px; margin-bottom: 14px; display: flex; justify-content: space-between; align-items: center; }
+  .pe-total-label { font-size: 13px; font-weight: 600; }
+  .pe-total-amount { font-size: 22px; font-weight: 700; color: #2a8a7d; }
+  .pe-body { display: flex; gap: 16px; margin-bottom: 10px; }
+  .pe-chart-col { flex: 0 0 180px; }
+  .pe-table-col { flex: 1; }
+  .pe-chart-title { font-size: 10px; font-weight: 600; text-align: center; margin-bottom: 4px; color: #475569; }
+  .pe-table { width: 100%; border-collapse: collapse; font-size: 10px; }
+  .pe-table th { background: #f0f8f6; border: 1px solid #94a3b8; padding: 5px 6px; font-weight: 600; text-align: center; font-size: 10px; }
+  .pe-table td { border: 1px solid #cbd5e1; padding: 4px 6px; }
+  .pe-table td.num { text-align: right; white-space: nowrap; }
+  .pe-table td.center { text-align: center; }
+  .pe-table tr.empty-row td { height: 20px; }
+  .pe-table tr.sum-row td { border-top: 2px solid #1a1a1a; font-weight: 700; background: #f8fafc; }
+  .pe-table tr.total-row td { border-top: 2px solid #3a9e8f; font-weight: 700; font-size: 12px; background: #f0fbf9; }
+  .pe-memo { border: 1px solid #e2e8f0; border-radius: 4px; padding: 6px 8px; margin-bottom: 8px; min-height: 30px; font-size: 10px; line-height: 1.5; }
+  .pe-memo-label { font-size: 9px; color: #64748b; margin-bottom: 2px; }
+  .pe-notes { font-size: 9px; color: #94a3b8; line-height: 1.6; }
+  .pe-footer { display: flex; justify-content: space-between; align-items: flex-end; margin-top: 8px; padding-top: 6px; border-top: 1px solid #e2e8f0; font-size: 9px; color: #94a3b8; }
+  .pe-compare-table { width: 100%; border-collapse: collapse; font-size: 10px; margin-bottom: 10px; }
+  .pe-compare-table th { background: #f0f8f6; border: 1px solid #94a3b8; padding: 5px 6px; font-weight: 600; text-align: center; font-size: 10px; }
+  .pe-compare-table td { border: 1px solid #cbd5e1; padding: 4px 6px; text-align: center; }
+  .pe-compare-table td:first-child { text-align: left; }
+  .pe-compare-table tr.compare-total td { border-top: 2px solid #3a9e8f; font-weight: 700; background: #f0fbf9; }
+  .pe-compare-table tr.compare-loan td { background: #fff5f6; }
+  .pe-net-box { background: #fffbeb; border: 1.5px solid #f59e0b; border-radius: 6px; padding: 6px 12px; text-align: center; margin-bottom: 8px; }
+  .pe-net-label { font-size: 10px; color: #92400e; }
+  .pe-net-amount { font-size: 16px; font-weight: 700; color: #92400e; }
+  .pe-perday { background: #f5f3ff; border: 1px solid #c4b5fd; border-radius: 6px; padding: 5px 12px; text-align: center; margin-bottom: 8px; font-size: 10px; color: #5b21b6; }
+  .pe-perday b { font-size: 14px; }
+  .pe-warn { border: 2px solid #dc2626; border-radius: 8px; padding: 24px; margin-top: 40px; text-align: center; font-family: sans-serif; }
+  .pe-loan { border: 1px solid #f4a3b4; border-radius: 6px; padding: 6px 12px; margin-bottom: 8px; background: #fff5f6; }
+  .pe-loan h3 { font-size: 10px; font-weight: 700; color: #9f3657; border-bottom: 1px solid #fbcfd6; padding-bottom: 2px; display: flex; justify-content: space-between; align-items: baseline; }
+  .pe-loan h3 span { font-size: 8px; font-weight: 400; color: #64748b; }
+  .pe-loan-main { text-align: center; font-size: 11px; color: #9f3657; line-height: 1.3; margin-top: 2px; }
+  .pe-loan-main b { font-size: 16px; color: #c2416a; }
+  .pe-loan-sub { text-align: center; font-size: 8.5px; color: #475569; }
+  .pe-diff { border: 1px solid #f4a3b4; border-radius: 6px; padding: 5px 12px; margin-bottom: 8px; background: #fff5f6; font-size: 10px; }
+  .pe-diff h3 { font-size: 10px; font-weight: 700; color: #9f3657; border-bottom: 1px solid #fbcfd6; padding-bottom: 2px; margin-bottom: 3px; }
+  .pe-diff-row { display: flex; justify-content: space-between; padding: 1px 0; }
+  .pe-diff-row b { color: #c2416a; font-size: 12px; }
   @media print {
-    @page { size: A4 portrait; margin: 25mm 20mm; }
+    @page { size: A4 portrait; margin: 12mm 14mm; }
     body { background: #fff !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; font-size: 11px; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
-    .header, .tabs, .content, #modal-root { display: none !important; }
-    #print-estimate { display: block !important; padding: 4mm 0; font-family: 'Hiragino Mincho ProN', 'Yu Mincho', 'MS PMincho', serif; color: #1a1a1a; min-width: 700px; }
-    .pe-title { text-align: center; font-size: 22px; font-weight: 700; letter-spacing: 6px; margin-bottom: 6px; border-bottom: 3px double #1a1a1a; padding-bottom: 10px; }
-    .pe-subtitle { text-align: center; font-size: 11px; color: #666; margin-bottom: 14px; }
-    .pe-meta { display: flex; justify-content: space-between; margin-bottom: 14px; align-items: flex-end; }
-    .pe-patient { font-size: 18px; font-weight: 700; border-bottom: 1px solid #1a1a1a; padding-bottom: 2px; min-width: 200px; }
-    .pe-info-right { text-align: right; font-size: 11px; line-height: 1.8; }
-    .pe-info-right span { border-bottom: 1px solid #ccc; padding-bottom: 1px; }
-    .pe-total-box { background: #f0f8f6; border: 2px solid #3a9e8f; border-radius: 6px; padding: 10px 16px; margin-bottom: 14px; display: flex; justify-content: space-between; align-items: center; }
-    .pe-total-label { font-size: 13px; font-weight: 600; }
-    .pe-total-amount { font-size: 22px; font-weight: 700; color: #2a8a7d; }
-    .pe-body { display: flex; gap: 16px; margin-bottom: 10px; }
-    .pe-chart-col { flex: 0 0 180px; }
-    .pe-table-col { flex: 1; }
-    .pe-chart-title { font-size: 10px; font-weight: 600; text-align: center; margin-bottom: 4px; color: #475569; }
-    .pe-table { width: 100%; border-collapse: collapse; font-size: 10px; }
-    .pe-table th { background: #f0f8f6; border: 1px solid #94a3b8; padding: 5px 6px; font-weight: 600; text-align: center; font-size: 10px; }
-    .pe-table td { border: 1px solid #cbd5e1; padding: 4px 6px; }
-    .pe-table td.num { text-align: right; white-space: nowrap; }
-    .pe-table td.center { text-align: center; }
-    .pe-table tr.empty-row td { height: 20px; }
-    .pe-table tr.sum-row td { border-top: 2px solid #1a1a1a; font-weight: 700; background: #f8fafc; }
-    .pe-table tr.total-row td { border-top: 2px solid #3a9e8f; font-weight: 700; font-size: 12px; background: #f0fbf9; }
-    .pe-memo { border: 1px solid #e2e8f0; border-radius: 4px; padding: 6px 8px; margin-bottom: 8px; min-height: 30px; font-size: 10px; line-height: 1.5; }
-    .pe-memo-label { font-size: 9px; color: #64748b; margin-bottom: 2px; }
-    .pe-notes { font-size: 9px; color: #94a3b8; line-height: 1.6; }
-    .pe-footer { display: flex; justify-content: space-between; align-items: flex-end; margin-top: 8px; padding-top: 6px; border-top: 1px solid #e2e8f0; font-size: 9px; color: #94a3b8; }
-    /* 印刷用比較表 */
-    .pe-compare-table { width: 100%; border-collapse: collapse; font-size: 10px; margin-bottom: 10px; }
-    .pe-compare-table th { background: #f0f8f6; border: 1px solid #94a3b8; padding: 5px 6px; font-weight: 600; text-align: center; font-size: 10px; }
-    .pe-compare-table td { border: 1px solid #cbd5e1; padding: 4px 6px; text-align: center; }
-    .pe-compare-table td:first-child { text-align: left; }
-    .pe-compare-table tr.compare-total td { border-top: 2px solid #3a9e8f; font-weight: 700; background: #f0fbf9; }
-    .pe-compare-table tr.compare-loan td { background: #fff5f6; }
-    .pe-loan { border: 1px solid #f4a3b4; border-radius: 6px; padding: 6px 12px; margin-bottom: 8px; background: #fff5f6; }
-    .pe-loan h3 { font-size: 10px; font-weight: 700; color: #9f3657; border-bottom: 1px solid #fbcfd6; padding-bottom: 2px; display: flex; justify-content: space-between; align-items: baseline; }
-    .pe-loan h3 span { font-size: 8px; font-weight: 400; color: #64748b; }
-    .pe-loan-main { text-align: center; font-size: 11px; color: #9f3657; line-height: 1.3; margin-top: 2px; }
-    .pe-loan-main b { font-size: 16px; color: #c2416a; }
-    .pe-loan-sub { text-align: center; font-size: 8.5px; color: #475569; }
-    .pe-diff { border: 1px solid #f4a3b4; border-radius: 6px; padding: 5px 12px; margin-bottom: 8px; background: #fff5f6; font-size: 10px; }
-    .pe-diff h3 { font-size: 10px; font-weight: 700; color: #9f3657; border-bottom: 1px solid #fbcfd6; padding-bottom: 2px; margin-bottom: 3px; }
-    .pe-diff-row { display: flex; justify-content: space-between; padding: 1px 0; }
-    .pe-diff-row b { color: #c2416a; font-size: 12px; }
+    .header, .tabs, .content, #modal-root, .toast { display: none !important; }
+    #print-estimate { display: block !important; position: static !important; visibility: visible !important; }
   }
 </style>
 </head>
@@ -221,7 +258,7 @@
   <div class="header-actions">
     <button onclick="showSaveModal()">💾 保存</button>
     <button onclick="showLoadModal()">📂 読込</button>
-    <button onclick="render();setTimeout(()=>window.print(),50)">🖨️ 印刷</button>
+    <button onclick="printEstimate()">🖨️ 印刷</button>
     <button onclick="resetAll()" style="border-color:rgba(255,255,255,0.5)">🔄 オールクリア</button>
   </div>
 </div>
@@ -262,7 +299,7 @@ const CATEGORIES = [
     { id:"gold_cr_post", name:"ゴールドCr（臼歯）", price:0, note:"時価" },
     { id:"hoken_cadcam_cr", name:"CAD/CAM冠（保険）", price:0 },
     { id:"hoken_silver_cr", name:"銀歯（保険）", price:0 },
-    { id:"core_post", name:"コア（土台）", price:11000 },
+    { id:"core_post", name:"コア（臼歯）", price:11000 },
   ]},
   { id:"crown_ant", name:"前歯（被せ物）", icon:"👑", note:"※別途コア料金 ¥11,000", items:[
     { id:"zr_ceramic_cr_ant", name:"ジルコニアセラミックCr（前歯）", price:165000 },
@@ -271,7 +308,7 @@ const CATEGORIES = [
     { id:"emax_cr_ant", name:"e.max Cr（前歯）", price:121000 },
     { id:"hoken_cadcam_ant", name:"CAD/CAM冠（保険）", price:0 },
     { id:"hoken_resin_ant", name:"硬質レジン前装冠（保険）", price:0 },
-    { id:"core_ant", name:"コア（土台）", price:11000 },
+    { id:"core_ant", name:"コア（前歯）", price:11000 },
   ]},
   { id:"denture", name:"入れ歯（義歯）", icon:"🔧", items:[
     { id:"hoken_denture", name:"保険床（両側）", price:0 },
@@ -368,9 +405,67 @@ function linkToothToItem(toothId, itemId) {
   const idx = arr.indexOf(toothId);
   if (idx >= 0) arr.splice(idx, 1); else arr.push(toothId);
   if (arr.length === 0) delete tMap[itemId];
+  cleanupTooth(toothId);
   render();
 }
 function getTeethForItem(itemId) { return currentTeethMap()[itemId] || []; }
+// 本数と部位の数を合わせる対象：インレー・被せ物（コア・時価を含む）。入れ歯・保険・自由入力は対象外
+const TOOTH_REQUIRED_CATS = ['inlay', 'crown_post', 'crown_ant'];
+function itemNeedsTeeth(item) {
+  if (item.custom || (item.price === 0 && !item.jika)) return false;
+  const cat = CATEGORIES.find(c => c.items.some(i => i.id === item.id));
+  return !!cat && TOOTH_REQUIRED_CATS.includes(cat.id);
+}
+function getToothMismatches() {
+  const tMap = currentTeethMap();
+  return currentItems().filter(itemNeedsTeeth)
+    .map(item => ({ item, linked: (tMap[item.id] || []).length }))
+    .filter(x => x.linked !== x.item.qty);
+}
+function toothStatusBadge(item) {
+  if (!itemNeedsTeeth(item)) return '';
+  const n = getTeethForItem(item.id).length;
+  if (n === item.qty) return `<span class="tooth-ok">✓ 部位 ${n}/${item.qty}</span>`;
+  return `<span class="tooth-ng">⚠ 部位 ${n}/${item.qty}${n > item.qty ? '（多い）' : ''}</span>`;
+}
+function printEstimate() {
+  render();
+  const mm = mode === 'simple' ? getToothMismatches() : [];  // 3プラン比較の印刷には歯式図が載らないため、チェックはシンプルのみ
+  const allItems = mode === 'simple' ? selectedItems : PLANS.flatMap(p => planItems[p.id]);
+  const noPrice = allItems.filter(i => i.jika && !(i.price > 0));
+  if (noPrice.length > 0) { showToast('時価の金額が未入力です：' + noPrice[0].name); switchTab('estimate'); return; }
+  if (mm.length === 0) { setTimeout(() => window.print(), 50); return; }
+  let h = `<div class="modal-overlay" onclick="if(event.target===this)closeModal()"><div class="modal-box">
+    <div class="modal-title" style="color:#9a3412">⚠ 部位の選択がまだです</div>
+    <div style="font-size:14px;color:#475569;margin-bottom:10px">本数と、歯式図で選んだ部位の数がそろうと印刷できます。</div>`;
+  mm.forEach(x => {
+    h += `<div style="padding:8px 10px;border:1px solid #fed7aa;background:#fff7ed;border-radius:8px;margin-bottom:6px;font-size:14px">
+      <div style="font-weight:600;color:#475569">${esc(x.item.name)}</div>
+      <div style="color:#9a3412;margin-top:2px">本数 ${x.item.qty}本 ／ 選んだ部位 ${x.linked}か所</div></div>`;
+  });
+  h += `<div style="display:flex;gap:8px;margin-top:12px">
+      <button onclick="closeModal();switchTab('quote');window.scrollTo(0,0)" style="flex:1;padding:10px;background:#4aad9e;color:#fff;border:none;border-radius:8px;font-size:14px;font-weight:600;cursor:pointer;font-family:inherit">見積書タブで部位を選ぶ</button>
+      <button onclick="closeModal()" style="padding:10px 16px;background:#fff;color:#475569;border:1px solid #cbd5e1;border-radius:8px;font-size:14px;cursor:pointer;font-family:inherit">閉じる</button>
+    </div></div></div>`;
+  document.getElementById('modal-root').innerHTML = h;
+}
+// 入れ歯の部位チェック（注意表示のみ。印刷は止めない）
+const DENTURE_TOOTH_COUNT = { nonclasp_1: [1, 1], nonclasp_2_4: [2, 4] };
+function getDentureNotes() {
+  const tMap = currentTeethMap();
+  const notes = [];
+  const dCat = CATEGORIES.find(c => c.id === 'denture');
+  currentItems().forEach(item => {
+    if (!dCat.items.some(i => i.id === item.id)) return;
+    const teeth = tMap[item.id] || [];
+    if (teeth.length === 0) return;
+    const rng = DENTURE_TOOTH_COUNT[item.id];
+    if (rng && (teeth.length < rng[0] * item.qty || teeth.length > rng[1] * item.qty)) notes.push(`${item.name}：選んだ部位が${teeth.length}歯です（${rng[0] === rng[1] ? rng[0] + '歯' : rng[0] + '〜' + rng[1] + '歯'}用${item.qty > 1 ? ' × ' + item.qty : ''}）`);
+    const dup = teeth.filter(t => Object.keys(tMap).some(k => k !== item.id && (isMainToothItem(k) || CORE_IDS.includes(k)) && tMap[k].includes(t)));
+    if (dup.length > 0) notes.push(`${dup.map(toothLabel).join('・')}：入れ歯で補う歯（歯がないところ）と、詰め物・被せ物が同じ歯に入っています`);
+  });
+  return notes;
+}
 function closeToothPanel() { activeTooth = null; render(); }
 function toothLabel(id) {
   const q = id.substring(0,2);
@@ -379,12 +474,16 @@ function toothLabel(id) {
   return (names[q]||q) + n;
 }
 
-function buildDentalChart(forPrint) {
+function buildDentalChart(forPrint, handler) {
+  handler = handler || 'toggleTooth';
   const teeth = forPrint ? (mode === 'compare' ? planSelectedTeeth[activePlan] : selectedTeeth) : currentSelectedTeeth();
   const tMap = forPrint ? (mode === 'compare' ? planTeethMap[activePlan] : itemTeethMap) : currentTeethMap();
-  const fs = forPrint ? 13 : 18;
-  const gap = forPrint ? 2 : 4;
-  const pad = forPrint ? '4px 6px' : '6px 10px';
+  const narrow = !forPrint && window.innerWidth < 480; // スマホ幅では歯式図がはみ出さないように詰める
+  const tiny = !forPrint && window.innerWidth < 360;   // 幅の狭いスマホ
+  const fs = forPrint ? 13 : (tiny ? 13 : (narrow ? 16 : 18));
+  const gap = forPrint ? 2 : (tiny ? 1 : (narrow ? 2 : 4));
+  const pad = forPrint ? '4px 6px' : (tiny ? '8px 1px' : (narrow ? '6px 4px' : '6px 10px'));
+  const mw = tiny ? 16 : 22;
   const selBg = '#fef3c7'; const selBorder = '#f59e0b';
   const linkBg = '#d6f0eb'; const linkBorder = '#4aad9e';
 
@@ -403,27 +502,27 @@ function buildDentalChart(forPrint) {
     const id = 'UR'+n;
     const sel = teeth.has(id);
     const hasLink = Object.values(tMap).some(a => a.includes(id));
-    const bg = sel ? (hasLink ? linkBg : selBg) : 'transparent';
-    const bd = sel ? (hasLink ? '2px solid '+linkBorder : '2px solid '+selBorder) : '2px solid transparent';
+    const bg = (!forPrint && rangeItem && (tMap[rangeItem] || []).includes(id)) ? '#ddd6fe' : (!forPrint && id === activeTooth) ? '#fde68a' : (sel ? (hasLink ? linkBg : selBg) : 'transparent');
+    const bd = (!forPrint && (tMap[PONTIC_KEY] || []).includes(id) && id !== activeTooth) ? '2px dashed #8b5cf6' : (!forPrint && rangeItem && (tMap[rangeItem] || []).includes(id)) ? '2px solid #8b5cf6' : (!forPrint && id === activeTooth) ? '2px solid #f59e0b' : (sel ? (hasLink ? '2px solid '+linkBorder : '2px solid '+selBorder) : '2px solid transparent');
     if (forPrint) {
       s += `<span style="padding:${pad};font-size:${fs}px;font-weight:700;color:${sel?'#fff':Q_COLORS.UR};background:${sel?(hasLink?linkBorder:Q_COLORS.UR):'transparent'};border:1px solid #333;border-radius:3px;min-width:14px;text-align:center">${n}</span>`;
     } else {
-      s += `<span onclick="toggleTooth('${id}')" style="cursor:pointer;padding:${pad};font-size:${fs}px;font-weight:700;color:${Q_COLORS.UR};background:${bg};border:${bd};border-radius:4px;min-width:22px;text-align:center;user-select:none">${n}</span>`;
+      s += `<span onclick="${handler}('${id}')" style="cursor:pointer;padding:${pad};font-size:${fs}px;font-weight:700;color:${Q_COLORS.UR};background:${bg};border:${bd};border-radius:4px;min-width:${mw}px;text-align:center;user-select:none">${n}</span>`;
     }
   }
   s += `</div>`;
-  s += `<div style="width:2px;background:#444;align-self:stretch;margin:0 ${gap}px"></div>`;
+  s += `<div style="width:2px;background:#444;align-self:stretch;margin:0 ${gap}px;flex-shrink:0"></div>`;
   s += `<div style="display:flex;gap:${gap}px">`;
   for (let n=1; n<=7; n++) {
     const id = 'UL'+n;
     const sel = teeth.has(id);
     const hasLink = Object.values(tMap).some(a => a.includes(id));
-    const bg = sel ? (hasLink ? linkBg : selBg) : 'transparent';
-    const bd = sel ? (hasLink ? '2px solid '+linkBorder : '2px solid '+selBorder) : '2px solid transparent';
+    const bg = (!forPrint && rangeItem && (tMap[rangeItem] || []).includes(id)) ? '#ddd6fe' : (!forPrint && id === activeTooth) ? '#fde68a' : (sel ? (hasLink ? linkBg : selBg) : 'transparent');
+    const bd = (!forPrint && (tMap[PONTIC_KEY] || []).includes(id) && id !== activeTooth) ? '2px dashed #8b5cf6' : (!forPrint && rangeItem && (tMap[rangeItem] || []).includes(id)) ? '2px solid #8b5cf6' : (!forPrint && id === activeTooth) ? '2px solid #f59e0b' : (sel ? (hasLink ? '2px solid '+linkBorder : '2px solid '+selBorder) : '2px solid transparent');
     if (forPrint) {
       s += `<span style="padding:${pad};font-size:${fs}px;font-weight:700;color:${sel?'#fff':Q_COLORS.UL};background:${sel?(hasLink?linkBorder:Q_COLORS.UL):'transparent'};border:1px solid #333;border-radius:3px;min-width:14px;text-align:center">${n}</span>`;
     } else {
-      s += `<span onclick="toggleTooth('${id}')" style="cursor:pointer;padding:${pad};font-size:${fs}px;font-weight:700;color:${Q_COLORS.UL};background:${bg};border:${bd};border-radius:4px;min-width:22px;text-align:center;user-select:none">${n}</span>`;
+      s += `<span onclick="${handler}('${id}')" style="cursor:pointer;padding:${pad};font-size:${fs}px;font-weight:700;color:${Q_COLORS.UL};background:${bg};border:${bd};border-radius:4px;min-width:${mw}px;text-align:center;user-select:none">${n}</span>`;
     }
   }
   s += `</div></div>`;
@@ -437,27 +536,27 @@ function buildDentalChart(forPrint) {
     const id = 'LR'+n;
     const sel = teeth.has(id);
     const hasLink = Object.values(tMap).some(a => a.includes(id));
-    const bg = sel ? (hasLink ? linkBg : selBg) : 'transparent';
-    const bd = sel ? (hasLink ? '2px solid '+linkBorder : '2px solid '+selBorder) : '2px solid transparent';
+    const bg = (!forPrint && rangeItem && (tMap[rangeItem] || []).includes(id)) ? '#ddd6fe' : (!forPrint && id === activeTooth) ? '#fde68a' : (sel ? (hasLink ? linkBg : selBg) : 'transparent');
+    const bd = (!forPrint && (tMap[PONTIC_KEY] || []).includes(id) && id !== activeTooth) ? '2px dashed #8b5cf6' : (!forPrint && rangeItem && (tMap[rangeItem] || []).includes(id)) ? '2px solid #8b5cf6' : (!forPrint && id === activeTooth) ? '2px solid #f59e0b' : (sel ? (hasLink ? '2px solid '+linkBorder : '2px solid '+selBorder) : '2px solid transparent');
     if (forPrint) {
       s += `<span style="padding:${pad};font-size:${fs}px;font-weight:700;color:${sel?'#fff':Q_COLORS.LR};background:${sel?(hasLink?linkBorder:Q_COLORS.LR):'transparent'};border:1px solid #333;border-radius:3px;min-width:14px;text-align:center">${n}</span>`;
     } else {
-      s += `<span onclick="toggleTooth('${id}')" style="cursor:pointer;padding:${pad};font-size:${fs}px;font-weight:700;color:${Q_COLORS.LR};background:${bg};border:${bd};border-radius:4px;min-width:22px;text-align:center;user-select:none">${n}</span>`;
+      s += `<span onclick="${handler}('${id}')" style="cursor:pointer;padding:${pad};font-size:${fs}px;font-weight:700;color:${Q_COLORS.LR};background:${bg};border:${bd};border-radius:4px;min-width:${mw}px;text-align:center;user-select:none">${n}</span>`;
     }
   }
   s += `</div>`;
-  s += `<div style="width:2px;background:#444;align-self:stretch;margin:0 ${gap}px"></div>`;
+  s += `<div style="width:2px;background:#444;align-self:stretch;margin:0 ${gap}px;flex-shrink:0"></div>`;
   s += `<div style="display:flex;gap:${gap}px">`;
   for (let n=1; n<=7; n++) {
     const id = 'LL'+n;
     const sel = teeth.has(id);
     const hasLink = Object.values(tMap).some(a => a.includes(id));
-    const bg = sel ? (hasLink ? linkBg : selBg) : 'transparent';
-    const bd = sel ? (hasLink ? '2px solid '+linkBorder : '2px solid '+selBorder) : '2px solid transparent';
+    const bg = (!forPrint && rangeItem && (tMap[rangeItem] || []).includes(id)) ? '#ddd6fe' : (!forPrint && id === activeTooth) ? '#fde68a' : (sel ? (hasLink ? linkBg : selBg) : 'transparent');
+    const bd = (!forPrint && (tMap[PONTIC_KEY] || []).includes(id) && id !== activeTooth) ? '2px dashed #8b5cf6' : (!forPrint && rangeItem && (tMap[rangeItem] || []).includes(id)) ? '2px solid #8b5cf6' : (!forPrint && id === activeTooth) ? '2px solid #f59e0b' : (sel ? (hasLink ? '2px solid '+linkBorder : '2px solid '+selBorder) : '2px solid transparent');
     if (forPrint) {
       s += `<span style="padding:${pad};font-size:${fs}px;font-weight:700;color:${sel?'#fff':Q_COLORS.LL};background:${sel?(hasLink?linkBorder:Q_COLORS.LL):'transparent'};border:1px solid #333;border-radius:3px;min-width:14px;text-align:center">${n}</span>`;
     } else {
-      s += `<span onclick="toggleTooth('${id}')" style="cursor:pointer;padding:${pad};font-size:${fs}px;font-weight:700;color:${Q_COLORS.LL};background:${bg};border:${bd};border-radius:4px;min-width:22px;text-align:center;user-select:none">${n}</span>`;
+      s += `<span onclick="${handler}('${id}')" style="cursor:pointer;padding:${pad};font-size:${fs}px;font-weight:700;color:${Q_COLORS.LL};background:${bg};border:${bd};border-radius:4px;min-width:${mw}px;text-align:center;user-select:none">${n}</span>`;
     }
   }
   s += `</div></div>`;
@@ -472,14 +571,293 @@ function buildDentalChart(forPrint) {
   return s;
 }
 
+// ===== 歯から選ぶ =====
+// 1〜3番＝前歯、4〜7番＝臼歯。1本の歯に入れる補綴（詰め物・被せ物）は1つ。コアは別に付け外しできる（根の治療をした歯だけ）
+const CORE_IDS = ['core_post', 'core_ant'];
+function toothIsAnterior(toothId) { return Number(toothId.substring(2)) <= 3; }
+function toothCoreId(toothId) {
+  const tMap = currentTeethMap(), items = currentItems();
+  const linked = CORE_IDS.find(c => (tMap[c] || []).includes(toothId));
+  if (linked) return linked;
+  const def = toothIsAnterior(toothId) ? 'core_ant' : 'core_post';
+  const pendOf = (c) => { const it = items.find(i => i.id === c); return it ? it.qty - (tMap[c] || []).length : 0; };
+  if (pendOf(def) > 0) return def;
+  const other = CORE_IDS.find(c => c !== def && pendOf(c) > 0);
+  return other || def;
+}
+function findItemDef(itemId) {
+  for (const cat of CATEGORIES) { const it = cat.items.find(i => i.id === itemId); if (it) return { cat, it }; }
+  return null;
+}
+function isMainToothItem(itemId) {
+  if (CORE_IDS.includes(itemId)) return false;
+  const d = findItemDef(itemId);
+  return !!d && TOOTH_REQUIRED_CATS.includes(d.cat.id);
+}
+function toothOptionGroups(toothId) {
+  const get = (cid) => CATEGORIES.find(c => c.id === cid);
+  const noCore = (c) => c.items.filter(i => !CORE_IDS.includes(i.id));
+  if (toothIsAnterior(toothId)) return [{ label: '被せ物（前歯）', items: noCore(get('crown_ant')) }];
+  return [{ label: '被せ物（臼歯）', items: noCore(get('crown_post')) }, { label: '詰め物（インレー）', items: noCore(get('inlay')) }];
+}
+// 入れ歯など、複数の歯にまたがる項目は「まとめて選ぶ」モードで歯を続けてタップする
+let rangeItem = null;
+let showAllOptions = false; // 歯のパネルで、治療内容にない補綴の一覧を開いているか
+function toggleAllOptions() { showAllOptions = !showAllOptions; render(); }
+function startRange(itemId) { rangeItem = itemId; activeTooth = null; render(); }
+function endRange() { rangeItem = null; render(); }
+function rangeSet(ids, on) {
+  if (!rangeItem) return;
+  const tMap = currentTeethMap();
+  const cur = new Set(tMap[rangeItem] || []);
+  ids.forEach(t => { if (on) cur.add(t); else cur.delete(t); });
+  if (cur.size > 0) tMap[rangeItem] = TEETH_IDS.filter(t => cur.has(t)); else delete tMap[rangeItem];
+  ids.forEach(cleanupTooth);
+  render();
+}
+// ブリッジのポンティック（歯がないところに入る歯）。被せ物を選んだ歯に印をつける。何本でも可
+const PONTIC_KEY = '__pontic';
+function isPontic(toothId, tMap) { return ((tMap || currentTeethMap())[PONTIC_KEY] || []).includes(toothId); }
+function setPontic(toothId, on) {
+  const tMap = currentTeethMap();
+  const cur = (tMap[PONTIC_KEY] || []).filter(t => t !== toothId);
+  if (on) cur.push(toothId);
+  if (cur.length > 0) tMap[PONTIC_KEY] = cur; else delete tMap[PONTIC_KEY];
+}
+function togglePontic(toothId) {
+  if (!toothHasCrown(toothId)) return;
+  const on = !isPontic(toothId);
+  setPontic(toothId, on);
+  if (on) { const cid = toothCoreId(toothId); if ((currentTeethMap()[cid] || []).includes(toothId)) unlinkToothItem(toothId, cid); } // ポンティックにコアはつかない
+  render();
+}
+// 部位の表示（被せ物のポンティックには印をつける）
+function teethText(itemId, teeth, tMap) {
+  const crown = isMainToothItem(itemId);
+  return teeth.map(t => toothLabel(t) + (crown && isPontic(t, tMap) ? '（ポンティック）' : '')).join(', ');
+}
+function pickTooth(id) {
+  if (rangeItem) { linkToothToItem(id, rangeItem); return; }
+  activeTooth = (activeTooth === id) ? null : id; showAllOptions = false; render();
+}
+// 歯と項目の紐付けを外す（歯から選んだ分は本数も1つ減らす）
+function unlinkToothItem(toothId, itemId) {
+  const tMap = currentTeethMap();
+  const arr = tMap[itemId] || [];
+  const idx = arr.indexOf(toothId);
+  if (idx < 0) return;
+  arr.splice(idx, 1);
+  if (arr.length === 0) delete tMap[itemId];
+  const items = currentItems();
+  const item = items.find(i => i.id === itemId);
+  if (item) { item.qty--; if (item.qty <= 0) { setCurrentItems(items.filter(i => i.id !== itemId)); delete tMap[itemId]; } }
+}
+function linkToothItemNew(toothId, itemId) {
+  const d = findItemDef(itemId); if (!d) return;
+  const tMap = currentTeethMap();
+  const items = currentItems();
+  let item = items.find(i => i.id === itemId);
+  if (!item) { item = { ...d.it, qty: 0 }; if (d.it.note === '時価') item.jika = true; items.push(item); }
+  if (!tMap[itemId]) tMap[itemId] = [];
+  tMap[itemId].push(toothId);
+  if (item.qty < tMap[itemId].length) item.qty = tMap[itemId].length; // 部位が決まっていない本数があれば、そこを先に埋める
+}
+function cleanupTooth(toothId) {
+  const tMap = currentTeethMap();
+  const linked = Object.keys(tMap).some(k => k !== PONTIC_KEY && tMap[k].includes(toothId));
+  if (!linked) setPontic(toothId, false);
+  const teeth = currentSelectedTeeth();
+  if (linked) teeth.add(toothId); else teeth.delete(toothId);
+}
+function assignToothItem(toothId, itemId) {
+  const tMap = currentTeethMap();
+  const already = (tMap[itemId] || []).includes(toothId);
+  // その歯に入っている補綴（コア以外）を外す
+  Object.keys(tMap).filter(k => isMainToothItem(k) && tMap[k].includes(toothId)).forEach(k => unlinkToothItem(toothId, k));
+  if (!already) linkToothItemNew(toothId, itemId);
+  // コアは被せ物の土台。詰め物（インレー）の歯・補綴を外した歯にコアが残らないようにする
+  if (!toothHasCrown(toothId)) { const cid = toothCoreId(toothId); if ((tMap[cid] || []).includes(toothId)) unlinkToothItem(toothId, cid); setPontic(toothId, false); }
+  cleanupTooth(toothId);
+  render();
+}
+// 歯式の整合性をそろえる（本数を減らす・項目を消す等で被せ物がなくなった歯から、コアとポンティックの印を外す）
+function normalizeTeeth() {
+  const tMap = currentTeethMap();
+  currentItems().forEach(i => { if (CORE_IDS.includes(i.id)) i.name = findItemDef(i.id).it.name; const d = findItemDef(i.id); if (d && d.it.note === '時価') i.jika = true; }); // 以前のバージョンで保存した見積もりにも対応
+  CORE_IDS.forEach(cid => { (tMap[cid] || []).slice().forEach(t => { if (!toothHasCrown(t)) unlinkToothItem(t, cid); }); });
+  (tMap[PONTIC_KEY] || []).slice().forEach(t => { if (!toothHasCrown(t)) setPontic(t, false); });
+  const linked = new Set(Object.keys(tMap).filter(k => k !== PONTIC_KEY).flatMap(k => tMap[k]));
+  const teeth = currentSelectedTeeth();
+  [...teeth].forEach(t => { if (!linked.has(t)) teeth.delete(t); });
+  linked.forEach(t => teeth.add(t));
+}
+function toothHasCrown(toothId) {
+  const tMap = currentTeethMap();
+  return Object.keys(tMap).some(k => k !== PONTIC_KEY && tMap[k].includes(toothId) && isMainToothItem(k) && ['crown_post', 'crown_ant'].includes(findItemDef(k).cat.id));
+}
+function toggleToothCore(toothId) {
+  if (isPontic(toothId)) return;
+  const cid = toothCoreId(toothId);
+  const tMap = currentTeethMap();
+  if ((tMap[cid] || []).includes(toothId)) unlinkToothItem(toothId, cid); else linkToothItemNew(toothId, cid);
+  cleanupTooth(toothId);
+  render();
+}
+function clearTooth(toothId) {
+  const tMap = currentTeethMap();
+  Object.keys(tMap).filter(k => tMap[k].includes(toothId)).forEach(k => {
+    if (isMainToothItem(k) || CORE_IDS.includes(k)) unlinkToothItem(toothId, k);
+    else { tMap[k] = tMap[k].filter(t => t !== toothId); if (tMap[k].length === 0) delete tMap[k]; }
+  });
+  cleanupTooth(toothId);
+  render();
+}
+function buildToothPicker() {
+  const tMap = currentTeethMap();
+  const items = currentItems();
+  if (rangeItem && !items.some(i => i.id === rangeItem)) rangeItem = null;
+  const spanItems = items.filter(i => !isMainToothItem(i.id) && !CORE_IDS.includes(i.id)); // 入れ歯・自由入力など
+  let h = `<div class="pick-card"><h4>🦷 歯式図</h4>
+    <div class="dc-hint">歯をタップ → その歯に入れるものを選ぶと、本数と部位がそろいます</div>
+    <div style="text-align:center">${buildDentalChart(false, 'pickTooth')}</div>
+    ${currentSelectedTeeth().size > 0 ? `<div class="dc-selected-count">${currentSelectedTeeth().size}部位 選択中${(tMap[PONTIC_KEY] || []).length > 0 ? `　<span style="color:#6d28d9">（点線＝ポンティック ${(tMap[PONTIC_KEY] || []).length}本）</span>` : ''}</div>` : ''}`;
+  if (rangeItem) {
+    const ri = items.find(i => i.id === rangeItem);
+    const up = TEETH_IDS.filter(t => t[0] === 'U'), lo = TEETH_IDS.filter(t => t[0] === 'L');
+    const cnt = (tMap[rangeItem] || []).length;
+    const sb = 'padding:5px 10px;border:1px solid #ddd6fe;background:#fff;color:#6d28d9;border-radius:6px;font-size:12px;font-weight:600;cursor:pointer;font-family:inherit';
+    h += `<div style="margin-top:10px;padding:10px;background:#f5f3ff;border:1px solid #c4b5fd;border-radius:8px">
+      <div style="font-size:13px;font-weight:700;color:#5b21b6">🔧 ${esc(ri.name)} の部位を選択中（${cnt}歯）</div>
+      <div style="font-size:11px;color:#64748b;margin:2px 0 8px">入れ歯で補う歯（歯がないところ）を、続けてタップしてください（もう一度タップで外れます）。</div>
+      <div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center">
+        <button style="${sb}" onclick='rangeSet(${JSON.stringify(up)},true)'>上の歯すべて</button>
+        <button style="${sb}" onclick='rangeSet(${JSON.stringify(lo)},true)'>下の歯すべて</button>
+        <button style="${sb}" onclick='rangeSet(${JSON.stringify(TEETH_IDS)},false)'>クリア</button>
+        <button onclick="endRange()" style="margin-left:auto;padding:6px 16px;border:none;background:#8b5cf6;color:#fff;border-radius:6px;font-size:13px;font-weight:600;cursor:pointer;font-family:inherit">完了</button>
+      </div></div>`;
+  } else if (spanItems.length > 0) {
+    h += `<div style="margin-top:10px"><div style="font-size:11px;color:#64748b;margin-bottom:4px">入れ歯は、補う歯（歯がないところ）をここからまとめて選べます</div>
+      <div style="display:flex;flex-wrap:wrap;gap:6px">${spanItems.map(i => { const n = (tMap[i.id] || []).length; return `<button onclick="startRange('${i.id}')" style="padding:6px 10px;border:1px solid #ddd6fe;background:#f5f3ff;color:#5b21b6;border-radius:8px;font-size:12px;font-weight:600;cursor:pointer;font-family:inherit">🔧 ${esc(i.name)}${n > 0 ? `（${n}歯）` : ''}</button>`; }).join('')}</div></div>`;
+  }
+  if (activeTooth && !rangeItem) {
+    const t = activeTooth;
+    const linkedIds = Object.keys(tMap).filter(k => k !== PONTIC_KEY && tMap[k].includes(t));
+    const cid = toothCoreId(t);
+    const pon = isPontic(t);
+    const coreDef = findItemDef(cid).it;
+    const coreOn = linkedIds.includes(cid);
+    h += `<div class="pick-panel">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <span style="font-size:13px;font-weight:700;color:#2a8a7d">🦷 ${toothLabel(t)} に入れるもの</span>
+        <span style="display:flex;align-items:center;gap:6px">${linkedIds.length > 0 ? `<button onclick="clearTooth('${t}')" style="padding:3px 8px;border:1px solid #fca5a5;background:#fef2f2;color:#dc2626;border-radius:6px;font-size:11px;cursor:pointer;font-family:inherit">この歯をクリア</button>` : ''}
+        <button onclick="closeToothPanel()" style="border:none;background:none;font-size:16px;color:#94a3b8;cursor:pointer;padding:0 4px">✕</button></span>
+      </div>`;
+    const chosen = items.filter(i => isMainToothItem(i.id));
+    if (chosen.length > 0) {
+      h += `<div class="pick-group" style="color:#2a8a7d">治療内容で選んだもの</div><div class="pick-grid">`;
+      chosen.forEach(c => {
+        const on = linkedIds.includes(c.id);
+        const rest = c.qty - (tMap[c.id] || []).length;
+        const sub = on ? 'この歯に入っています' : (rest > 0 ? `この歯に入れる（あと${rest}本）` : '部位はそろっています（押すと1本追加）');
+        h += `<button class="pick-btn ${on ? 'on' : ''}" ${!on && rest > 0 ? 'style="border:2px solid #f59e0b;background:#fffbeb"' : ''} onclick="assignToothItem('${t}','${c.id}')"><span>${on ? '✓ ' : ''}${esc(c.name)}</span><span class="p" style="color:${on ? '#2a8a7d' : (rest > 0 ? '#9a3412' : '#94a3b8')}">${sub}</span></button>`;
+      });
+      h += `</div>`;
+      h += `<div style="margin-top:8px"><button onclick="toggleAllOptions()" style="padding:5px 10px;border:1px solid #cbd5e1;background:#fff;color:#475569;border-radius:6px;font-size:12px;cursor:pointer;font-family:inherit">${showAllOptions ? '▲ 一覧を閉じる' : '＋ 治療内容にない補綴を、この歯に追加する'}</button></div>`;
+    }
+    if (chosen.length === 0 || showAllOptions)
+    toothOptionGroups(t).forEach(g => {
+      h += `<div class="pick-group">${g.label}</div><div class="pick-grid">`;
+      g.items.forEach(it => {
+        const on = linkedIds.includes(it.id);
+        const cur = items.find(i => i.id === it.id);
+        const pl = it.note === '時価' ? (cur && cur.price > 0 ? '¥' + fmt(cur.price) + '（時価）' : '時価') : (it.price === 0 ? '保険' : '¥' + fmt(it.price));
+        h += `<button class="pick-btn ${on ? 'on' : ''}" onclick="assignToothItem('${t}','${it.id}')"><span>${on ? '✓ ' : ''}${it.name.replace(/（臼歯）|（前歯）/, '')}</span><span class="p" style="${it.price === 0 && it.note !== '時価' ? 'color:#94a3b8' : ''}">${pl}</span></button>`;
+      });
+      h += `</div>`;
+    });
+    if (toothHasCrown(t)) {
+      h += `<div class="pick-core ${pon ? 'on' : ''}" style="${pon ? 'background:#ede9fe;border:2px solid #8b5cf6' : 'background:#f5f3ff;border:1px solid #ddd6fe'}" onclick="togglePontic('${t}')">
+        <span style="width:18px;height:18px;border-radius:4px;border:2px solid ${pon ? '#8b5cf6' : '#cbd5e1'};background:${pon ? '#8b5cf6' : '#fff'};display:flex;align-items:center;justify-content:center;flex-shrink:0;color:#fff;font-size:11px">${pon ? '✓' : ''}</span>
+        <span style="flex:1">ブリッジのポンティック（歯がないところ）<span style="display:block;font-size:10px;color:#5b21b6">ブリッジで歯がないところに入る歯に印をつけます。2本以上でも、1本ずつチェックしてください</span></span>
+      </div>`;
+    }
+    if (!toothHasCrown(t)) {
+      h += `<div style="margin-top:8px;padding:8px 10px;background:#f8fafc;border:1px dashed #cbd5e1;border-radius:8px;font-size:11px;color:#94a3b8">コア（土台）は、被せ物を選んだ歯にだけつけられます。</div>`;
+    } else if (pon) {
+      h += `<div style="margin-top:8px;padding:8px 10px;background:#f8fafc;border:1px dashed #cbd5e1;border-radius:8px;font-size:11px;color:#94a3b8">ポンティックにはコア（土台）はつきません。</div>`;
+    } else
+    h += `<div class="pick-core ${coreOn ? 'on' : ''}" onclick="toggleToothCore('${t}')">
+        <span style="width:18px;height:18px;border-radius:4px;border:2px solid ${coreOn ? '#f59e0b' : '#cbd5e1'};background:${coreOn ? '#f59e0b' : '#fff'};display:flex;align-items:center;justify-content:center;flex-shrink:0;color:#fff;font-size:11px">${coreOn ? '✓' : ''}</span>
+        <span style="flex:1">コア（土台）もつける${(() => { const c = items.find(i => i.id === cid); const r = c ? c.qty - (tMap[cid] || []).length : 0; return !coreOn && r > 0 ? ` <span class="tooth-ng" style="margin:0">あと${r}本</span>` : ''; })()}<span style="display:block;font-size:10px;color:#92400e">根の治療をした歯のみ。不要な歯はチェックなしのままで</span></span>
+        <span style="font-weight:600;color:#92400e;flex-shrink:0">¥${fmt(coreDef.price)}</span>
+      </div>`;
+    const others = items.filter(i => !isMainToothItem(i.id) && !CORE_IDS.includes(i.id));
+    if (others.length > 0) {
+      h += `<div class="pick-group">そのほかの項目（入れ歯・自由入力など）をこの歯に紐付け</div>`;
+      others.forEach(item => {
+        const linked = linkedIds.includes(item.id);
+        h += `<div onclick="linkToothToItem('${t}','${item.id}')" style="display:flex;align-items:center;gap:8px;padding:6px 8px;margin-bottom:3px;background:${linked?'#d1f5ee':'#fff'};border:1px solid ${linked?'#4aad9e':'#e2e8f0'};border-radius:6px;cursor:pointer;font-size:12px">
+          <span style="width:18px;height:18px;border-radius:4px;border:2px solid ${linked?'#4aad9e':'#cbd5e1'};background:${linked?'#4aad9e':'#fff'};display:flex;align-items:center;justify-content:center;flex-shrink:0;color:#fff;font-size:11px">${linked?'✓':''}</span>
+          <span style="flex:1">${esc(item.name)}</span></div>`;
+      });
+    }
+    h += `</div>`;
+  }
+  h += `</div>`;
+  return h;
+}
+// ===== 時価の金額 =====
+function setItemPrice(id, v) {
+  const item = currentItems().find(i => i.id === id);
+  if (item) item.price = Math.max(0, Math.floor(Number(v) || 0));
+  render();
+}
+// ===== プランのコピー =====
+function copyPlanFrom(srcId) {
+  if (srcId === activePlan) return;
+  const src = PLANS.find(p => p.id === srcId), dst = PLANS.find(p => p.id === activePlan);
+  if (planItems[activePlan].length > 0 && !confirm(dst.label + ' の内容を、' + src.label + ' の内容で置きかえますか？')) return;
+  planItems[activePlan] = JSON.parse(JSON.stringify(planItems[srcId]));
+  planTeethMap[activePlan] = JSON.parse(JSON.stringify(planTeethMap[srcId]));
+  planSelectedTeeth[activePlan] = new Set(planSelectedTeeth[srcId]);
+  activeTooth = null;
+  render();
+  showToast(src.label + ' からコピーしました');
+}
+// ===== 1日あたり =====
+let useYears = 10; // 「何年使うと考えるか」の設定（目安。保証年数ではない）
+// 見積書・印刷に載せる内容（見積書タブで選ぶ）
+const dedOnQuote = false;   // 医療費控除後の実質負担額は、見積書・印刷には載せない（医療費控除タブ・補綴を選ぶタブでのみ表示）
+const perDayOnQuote = false; // 「1日あたり」の表示は使わない（見積書・印刷・比較表のどこにも出さない）
+function setQuoteOpt(key, v) {
+  if (key === 'loan') loanOnQuote = v;
+  render();
+}
+const USE_YEAR_PRESETS = [5, 10, 15, 20];
+function setUseYears(v) { v = Math.floor(Number(v)); useYears = (v >= 1 && v <= 50) ? v : 10; render(); }
+function perYear(total) { return Math.round(total / useYears); }
+function perDay(total) { return Math.round(total / (useYears * 365)); }
+
 // ===== 計算関数 =====
 function getTaxRate(taxableIncome) {
   for (const b of TAX_BRACKETS) { if (taxableIncome >= b.min && taxableIncome < b.max) return b.rate; }
   return 0.45;
 }
+// 給与所得控除（令和7年分以後：年収190万円以下は65万円）
+// 基礎控除（令和7・8年分。合計所得金額に応じて58万〜95万円）
+function getBasicDeduction(shotoku) {
+  if (shotoku <= 1320000) return 950000;
+  if (shotoku <= 3360000) return 880000;
+  if (shotoku <= 4890000) return 680000;
+  if (shotoku <= 6550000) return 630000;
+  if (shotoku <= 23500000) return 580000;
+  if (shotoku <= 24000000) return 480000;
+  if (shotoku <= 24500000) return 320000;
+  if (shotoku <= 25000000) return 160000;
+  return 0;
+}
 function getSalaryDeduction(income) {
-  if (income <= 1625000) return 550000;
-  if (income <= 1800000) return income * 0.4 - 100000;
+  if (income <= 1900000) return 650000;
   if (income <= 3600000) return income * 0.3 + 80000;
   if (income <= 6600000) return income * 0.2 + 440000;
   if (income <= 8500000) return income * 0.1 + 1100000;
@@ -488,8 +866,9 @@ function getSalaryDeduction(income) {
 function calcRefund(totalWithTax, otherMed, reimbursement, income) {
   const total = totalWithTax + otherMed;
   const net = Math.max(0, total - reimbursement);
-  const taxable = Math.max(0, income - getSalaryDeduction(income) - 480000);
-  const threshold = Math.min(Math.floor(taxable * 0.05), 100000);
+  const shotoku = Math.max(0, income - getSalaryDeduction(income));       // 総所得金額（給与のみの場合）
+  const taxable = Math.max(0, shotoku - getBasicDeduction(shotoku));
+  const threshold = Math.min(Math.floor(shotoku * 0.05), 100000);          // 10万円、または総所得金額等の5%（200万円未満の場合）
   const ded = Math.min(Math.max(0, net - threshold), 2000000);
   const rate = getTaxRate(taxable);
   const incomeTax = Math.floor(ded * rate);
@@ -654,7 +1033,7 @@ function buildPlanDiffBox() {
   d.pairs.forEach(p => {
     h += `<div class="plan-diff-row">
       <div class="l">${p.from.plan.icon} ${p.from.plan.label} → ${p.to.plan.icon} ${p.to.plan.label}<span>月々 ¥${fmt(p.from.monthly)} → ¥${fmt(p.to.monthly)}</span></div>
-      <div class="r"><b>月々 ＋¥${fmt(p.dMonthly)}</b><span>1日あたり 約＋¥${fmt(Math.round(p.dMonthly / 30))}　／　総額の差 ¥${fmt(p.dTotal)}</span></div>
+      <div class="r"><b>月々 ＋¥${fmt(p.dMonthly)}</b><span>総額の差 ¥${fmt(p.dTotal)}</span></div>
     </div>`;
     const pt = planPeriodText(p);
     if (pt) h += `<div style="font-size:12px;color:#9f3657;padding:4px 12px 0">↳ ${pt}</div>`;
@@ -713,7 +1092,7 @@ function setMode(m) {
 
 function switchPlan(planId) {
   // Save current activeTooth state
-  activeTooth = null;
+  activeTooth = null; rangeItem = null;
   activePlan = planId;
   render();
 }
@@ -723,7 +1102,7 @@ function addItem(catIdx, itemIdx) {
   const item = CATEGORIES[catIdx].items[itemIdx];
   const items = currentItems();
   const exists = items.find(i => i.id === item.id);
-  if (exists) exists.qty++; else items.push({ ...item, qty: 1 });
+  if (exists) exists.qty++; else items.push(item.note === '時価' ? { ...item, qty: 1, jika: true } : { ...item, qty: 1 });
   render();
 }
 function removeItem(id) {
@@ -731,7 +1110,9 @@ function removeItem(id) {
   const tMap = currentTeethMap();
   const filtered = items.filter(i => i.id !== id);
   setCurrentItems(filtered);
+  const freed = tMap[id] || [];
   delete tMap[id];
+  freed.forEach(cleanupTooth);
   render();
 }
 function clearAllItems() {
@@ -758,6 +1139,7 @@ function resetAll() {
   memo = '';
   annualIncome = 7000000; otherMedical = 0; insuranceReimbursement = 0;
   customCounter = 0; activeTooth = null; openCategories = {};
+  useYears = 10;
   loanRate = LOAN.rateDefault; loanMonthly = null; loanBudget = 10000; loanDownMode = 'none'; loanDownCustom = 0; loanOnQuote = true;
   planItems = { platinum: [], gold: [], silver: [] };
   planTeethMap = { platinum: {}, gold: {}, silver: {} };
@@ -776,6 +1158,10 @@ function changeQty(id, delta) {
   const items = currentItems();
   const item = items.find(i => i.id === id);
   if (item) item.qty = Math.max(0, item.qty + delta);
+  if (item && delta < 0) {
+    const tm = currentTeethMap();
+    while (tm[id] && tm[id].length > item.qty) { const t = tm[id].pop(); if (tm[id].length === 0) delete tm[id]; cleanupTooth(t); }
+  }
   const remaining = items.filter(i => i.qty > 0);
   // Clean up teethMap for removed items
   if (!remaining.find(i => i.id === id)) {
@@ -789,7 +1175,7 @@ function addCustom() {
   const nameEl = document.getElementById('custom-name');
   const priceEl = document.getElementById('custom-price');
   const name = nameEl.value.trim();
-  const price = parseInt(priceEl.value) || 0;
+  const price = Math.max(0, parseInt(priceEl.value) || 0); // マイナスの金額は0円として扱う
   if (!name) return;
   customCounter++;
   const items = currentItems();
@@ -805,13 +1191,14 @@ function setPlanDate(v) { planDate = v; }
 function setMemo(v) {
   if (mode === 'compare') { planMemos[activePlan] = v; } else { memo = v; }
 }
-function setIncome(v) { annualIncome = v; render(); }
-function setOtherMedical(v) { otherMedical = v; render(); }
-function setReimbursement(v) { insuranceReimbursement = v; render(); }
+function setIncome(v) { annualIncome = Math.max(0, v || 0); render(); }
+function setOtherMedical(v) { otherMedical = Math.max(0, v || 0); render(); }
+function setReimbursement(v) { insuranceReimbursement = Math.max(0, v || 0); render(); }
 function toggleCategory(id) { openCategories[id] = !openCategories[id]; render(); }
 
 function showToast(msg) {
   const d = document.createElement('div');
+  d.className = 'toast';
   d.style.cssText = 'position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#0c4a6e;color:#fff;padding:10px 24px;border-radius:10px;font-size:13px;font-weight:600;z-index:2000;box-shadow:0 4px 12px rgba(0,0,0,0.2);';
   d.textContent = msg; document.body.appendChild(d); setTimeout(() => d.remove(), 2000);
 }
@@ -846,9 +1233,10 @@ function loadState(s) {
   patientName = s.patientName || ''; doctorName = s.doctorName || '';
   planDate = s.planDate || new Date().toISOString().slice(0, 10);
   memo = s.memo || ''; selectedItems = s.selectedItems || [];
-  annualIncome = s.annualIncome || 7000000; otherMedical = s.otherMedical || 0;
+  annualIncome = (s.annualIncome >= 0) ? s.annualIncome : 7000000; otherMedical = s.otherMedical || 0;
   insuranceReimbursement = s.insuranceReimbursement || 0;
   customCounter = s.customCounter || 0;
+  useYears = (s.useYears >= 1 && s.useYears <= 50) ? s.useYears : 10;
   loanRate = (s.loanRate >= LOAN.rateMin && s.loanRate <= LOAN.rateCeil) ? s.loanRate : LOAN.rateDefault;
   loanMonthly = (s.loanMonthly >= LOAN.minMonthly) ? s.loanMonthly : null; loanBudget = s.loanBudget || 10000;
   loanDownMode = s.loanDownMode === 'custom' ? 'custom' : 'none';
@@ -978,7 +1366,7 @@ function renderTabs() {
 }
 
 // ===== Plan cards for compare mode =====
-function buildPlanCards() {
+function buildPlanCards(forQuote) {
   let h = '<div class="plan-cards">';
   PLANS.forEach(plan => {
     const { total, count } = getPlanTotal(plan.id);
@@ -988,7 +1376,7 @@ function buildPlanCards() {
     if (isActive) h += `<div class="plan-card-badge">編集中</div>`;
     h += `<div class="plan-card-name">${plan.icon} ${plan.label}</div>`;
     h += `<div class="plan-card-total">¥${fmt(total)}</div>`;
-    if (total > 0 && refund.totalRefund > 0) {
+    if (!forQuote && total > 0 && refund.totalRefund > 0) {
       h += `<div class="plan-card-detail">還付: -¥${fmt(refund.totalRefund)}</div>`;
       h += `<div class="plan-card-detail">実質: ¥${fmt(total - refund.totalRefund)}</div>`;
     }
@@ -1002,7 +1390,8 @@ function buildPlanCards() {
 }
 
 // ===== 比較表 =====
-function buildCompareTable() {
+function buildCompareTable(forQuote) {
+  const showDed = !forQuote || dedOnQuote, showPerDay = false; // 「1日あたり」の表示は使わない
   // Collect all unique items across plans
   const allItemIds = new Map(); // id -> name
   PLANS.forEach(plan => {
@@ -1044,6 +1433,7 @@ function buildCompareTable() {
   });
   h += '</tr>';
 
+  if (showDed) {
   // Refund row
   h += '<tr><td>還付目安</td>';
   PLANS.forEach(plan => {
@@ -1061,6 +1451,16 @@ function buildCompareTable() {
     h += `<td class="col-${plan.id}" style="font-weight:700;color:#92400e">${total > 0 ? '¥' + fmt(total - refund.totalRefund) : '—'}</td>`;
   });
   h += '</tr>';
+  }
+
+  if (showPerDay) {
+  h += `<tr class="compare-perday"><td style="color:#6d28d9">📅 1日あたり<br><span style="font-size:10px;font-weight:400">${useYears}年使うと考えた場合</span></td>`;
+  PLANS.forEach(plan => {
+    const { total } = getPlanTotal(plan.id);
+    h += total > 0 ? `<td style="font-weight:700;color:#6d28d9">約¥${fmt(perDay(total))}<br><span style="font-size:10px;font-weight:400">1年あたり ¥${fmt(perYear(total))}</span></td>` : `<td style="color:#cbd5e1">—</td>`;
+  });
+  h += '</tr>';
+  }
 
   if (loanOnQuote) {
     h += `<tr class="compare-loan"><td style="color:#9f3657">💳 デンタルローン<br><span style="font-size:10px;font-weight:400">月々の目安（年利${fmtRate(loanRate)}）</span></td>`;
@@ -1078,8 +1478,37 @@ function buildCompareTable() {
   return h;
 }
 
+function buildPerDayBar(total) {
+  return `<div class="perday-bar">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
+      <div><div style="font-size:11px;color:#6d28d9;font-weight:600">📅 ${useYears}年使うと考えると</div>
+        <div style="font-size:20px;font-weight:700;color:#5b21b6">1日あたり 約¥${fmt(perDay(total))}</div>
+        <div style="font-size:11px;color:#6d28d9">1年あたり ¥${fmt(perYear(total))}</div></div>
+      <div style="display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-end;max-width:130px">${USE_YEAR_PRESETS.map(y => `<button class="yb ${useYears === y ? 'active' : ''}" onclick="setUseYears(${y})">${y}年</button>`).join('')}</div>
+    </div>
+    <div style="font-size:10px;color:#64748b;margin-top:4px">※ 治療費を年数で割った目安です（年数は説明用の設定で、持ちを保証するものではありません）。</div>
+  </div>`;
+}
+
+// ===== 印刷を1枚に収める =====
+// A4縦・余白 上下12mm 左右14mm → 印刷できる範囲は 幅182mm(688px)×高さ273mm(1032px)。はみ出すときは全体を縮小する
+const PRINT_PAGE_H = 1032, PRINT_SAFE = 0.96;
+function setPrintHtml(pe) {
+  const el = document.getElementById('print-estimate');
+  el.innerHTML = `<div id="print-fit">${pe}</div>`;
+  const fit = document.getElementById('print-fit');
+  const prev = el.style.cssText;
+  el.style.cssText = 'display:block;position:absolute;left:-9999px;top:0;visibility:hidden';
+  const h = fit.offsetHeight;
+  el.style.cssText = prev;
+  const z = Math.min(1, (PRINT_PAGE_H * PRINT_SAFE) / Math.max(1, h));
+  fit.style.zoom = z < 1 ? String(Math.max(0.5, z)) : '';
+  el.dataset.zoom = z.toFixed(3);
+}
+
 // ===== メイン描画 =====
 function render() {
+  normalizeTeeth();
   renderTabs();
   const { total, count } = getTotals();
   const refund = calcRefund(total, otherMedical, insuranceReimbursement, annualIncome);
@@ -1101,6 +1530,7 @@ function render() {
     est += `</div>`;
     est += `<hr style="border:none;border-top:1px solid #e2e8f0;margin:0 0 16px">`;
     est += `<h3 style="font-size:15px;color:#2a8a7d;margin-bottom:10px;font-weight:700">✏️ ${PLANS.find(p=>p.id===activePlan).icon} ${PLANS.find(p=>p.id===activePlan).label} を編集</h3>`;
+    est += `<div class="copy-row"><span>📋 ほかのプランからコピー：</span>${PLANS.filter(p => p.id !== activePlan).map(p => `<button onclick="copyPlanFrom('${p.id}')" ${planItems[p.id].length === 0 ? 'disabled style="opacity:0.4;cursor:not-allowed"' : ''}>${p.icon} ${p.label}</button>`).join('')}<span style="font-size:11px">（コピーしたあと、見積書タブの歯式図で素材だけ入れかえられます）</span></div>`;
   }
 
   est += `<div class="total-bar">
@@ -1133,7 +1563,9 @@ function render() {
     </div>`;
     items.forEach(item => {
       est += `<div class="selected-item">
-        <div style="flex:1;min-width:0"><span style="font-size:13px;font-weight:500">${esc(item.name)}${item.custom ? ' <span style="background:#fef3c7;color:#92400e;font-size:10px;padding:1px 6px;border-radius:4px">自由入力</span>' : ''}</span></div>
+        <div style="flex:1;min-width:0"><span style="font-size:13px;font-weight:500">${esc(item.name)}${item.custom ? ' <span style="background:#fef3c7;color:#92400e;font-size:10px;padding:1px 6px;border-radius:4px">自由入力</span>' : ''}</span>
+          ${getTeethForItem(item.id).length > 0 ? `<div style="font-size:10px;color:#2a8a7d">部位: ${teethText(item.id, getTeethForItem(item.id))}</div>` : ''}${toothStatusBadge(item)}
+          ${item.jika ? `<div style="margin-top:3px;font-size:11px;color:#92400e">時価 1本 <input type="number" class="jika-input" value="${item.price || ''}" placeholder="金額を入力" onchange="setItemPrice('${item.id}',this.value)" step="1000"> 円${item.price > 0 ? '' : ' <b>← 本日の金額を入れてください</b>'}</div>` : ''}</div>
         <div style="display:flex;align-items:center;gap:6px;flex-shrink:0">
           <button class="qty-btn" onclick="changeQty('${item.id}',-1)">−</button>
           <span style="font-size:14px;font-weight:600;min-width:20px;text-align:center">${item.qty}</span>
@@ -1188,11 +1620,16 @@ function render() {
     </div>
   </div>`;
 
+  const oc = (key, on, label) => `<label class="opt-chip ${on ? 'on' : ''}"><input type="checkbox" ${on ? 'checked' : ''} onchange="setQuoteOpt('${key}',this.checked)">${label}</label>`;
+  q += `<div class="opt-card"><h4>🖨️ 見積書・印刷に載せる内容</h4>
+    ${oc('loan', loanOnQuote, '💳 デンタルローンのお支払い例')}
+    <div style="font-size:11px;color:#94a3b8">チェックを外すと、この見積書と印刷にローンの案内が入りません。患者さまに合わせて選んでください。</div></div>`;
+
   if (mode === 'compare') {
     // Show comparison summary in quote tab
     q += `<h3 style="font-size:18px;color:#2a8a7d;margin-bottom:14px;text-align:center;font-weight:700">3プラン比較</h3>`;
-    q += buildPlanCards();
-    q += buildCompareTable();
+    q += buildPlanCards(true);
+    q += buildCompareTable(true);
   } else {
     q += `<div class="total-bar">
       <div><div style="font-size:11px;opacity:0.7">お見積り合計金額（税込）</div><div style="font-size:24px;font-weight:700">¥${fmt(total)}</div></div>
@@ -1200,32 +1637,23 @@ function render() {
     </div>`;
   }
 
-  // 歯式図
-  q += `<div class="dc-card">
-    <h4>歯式図 <span style="font-size:10px;font-weight:400;color:#94a3b8">（タップで部位を選択→治療内容を紐付け）</span></h4>
-    ${buildDentalChart(false)}
-    ${currentSelectedTeeth().size > 0 ? `<div class="dc-selected-count">${currentSelectedTeeth().size}部位 選択中</div>` : ''}`;
-  if (activeTooth && items.length > 0) {
-    q += `<div style="margin-top:8px;padding:10px;background:#f0fbf9;border:1px solid #6dc4b5;border-radius:8px">
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
-        <span style="font-size:12px;font-weight:600;color:#2a8a7d">🦷 ${toothLabel(activeTooth)} の治療内容</span>
-        <button onclick="closeToothPanel()" style="border:none;background:none;font-size:16px;color:#94a3b8;cursor:pointer;padding:0 4px">✕</button>
-      </div>`;
-    items.forEach(item => {
-      const teeth = getTeethForItem(item.id);
-      const linked = teeth.includes(activeTooth);
-      q += `<div onclick="linkToothToItem('${activeTooth}','${item.id}')" style="display:flex;align-items:center;gap:8px;padding:6px 8px;margin-bottom:3px;background:${linked?'#d1f5ee':'#fff'};border:1px solid ${linked?'#4aad9e':'#e2e8f0'};border-radius:6px;cursor:pointer;font-size:12px">
-        <span style="width:18px;height:18px;border-radius:4px;border:2px solid ${linked?'#4aad9e':'#cbd5e1'};background:${linked?'#4aad9e':'#fff'};display:flex;align-items:center;justify-content:center;flex-shrink:0;color:#fff;font-size:11px">${linked?'✓':''}</span>
-        <span style="flex:1">${esc(item.name)}</span>
-        <span style="color:#64748b;flex-shrink:0">¥${fmt(item.price)}</span>
-      </div>`;
-    });
-    q += `</div>`;
-  } else if (activeTooth && items.length === 0) {
-    q += `<div style="margin-top:8px;padding:10px;background:#fef3c7;border:1px solid #f59e0b;border-radius:8px;font-size:12px;color:#92400e;text-align:center">
-      「${mode === 'compare' ? 'プラン編集' : '補綴を選ぶ'}」タブで治療項目を追加してから紐付けできます</div>`;
+  // 部位チェック
+  const toothMm = getToothMismatches();
+  if (toothMm.length > 0) {
+    q += `<div class="tooth-warn">
+      <div style="font-weight:700;margin-bottom:4px">⚠ ${mode === 'simple' ? '印刷の前に、' : ''}本数と同じ数の部位を選んでください</div>
+      ${toothMm.map(x => `<div>・${esc(x.item.name)}：本数 ${x.item.qty}本 ／ 部位 ${x.linked}か所</div>`).join('')}
+      <div style="font-size:11px;color:#475569;margin-top:6px">下の歯式図で歯をタップすると、治療内容で選んだものが候補に出ます。入れ歯・保険・自由入力は部位の選択はいりません。</div>
+    </div>`;
   }
-  q += `</div>`;
+
+  const dNotes = getDentureNotes();
+  if (dNotes.length > 0) {
+    q += `<div class="tooth-warn" style="background:#f5f3ff;border-color:#c4b5fd;color:#5b21b6"><div style="font-weight:700;margin-bottom:4px">🔧 入れ歯の部位を確認してください</div>${dNotes.map(n => `<div>・${esc(n)}</div>`).join('')}<div style="font-size:11px;color:#475569;margin-top:6px">確認用の表示です。このまま印刷もできます。</div></div>`;
+  }
+
+  // 歯式図（歯から選ぶ）
+  q += buildToothPicker();
 
   // 選択項目一覧 (simple mode or per-plan in compare mode)
   if (mode === 'simple' && items.length > 0) {
@@ -1234,7 +1662,7 @@ function render() {
     items.forEach(item => {
       const badge = item.custom ? '<span style="background:#fef3c7;color:#92400e;font-size:10px;padding:1px 6px;border-radius:4px;margin-left:6px">自由入力</span>' : '';
       const teeth = getTeethForItem(item.id);
-      const teethBadge = teeth.length > 0 ? `<div style="font-size:10px;color:#2a8a7d;margin-top:2px">部位: ${teeth.map(t=>toothLabel(t)).join(', ')}</div>` : '';
+      const teethBadge = (teeth.length > 0 ? `<div style="font-size:10px;color:#2a8a7d;margin-top:2px">部位: ${teethText(item.id, teeth)}</div>` : '') + toothStatusBadge(item);
       q += `<div style="padding:6px 0;border-bottom:1px solid #f1f5f9">
         <div class="row"><span style="flex:1">${esc(item.name)}${badge}${item.qty > 1 ? ' <span style="color:#64748b">×' + item.qty + '</span>' : ''}</span>
         <span style="font-weight:600;flex-shrink:0">¥${fmt(item.price * item.qty)}</span></div>${teethBadge}</div>`;
@@ -1247,7 +1675,7 @@ function render() {
   }
 
   // 還付参考 (simple mode)
-  if (mode === 'simple' && total > 0 && refund.totalRefund > 0) {
+  if (mode === 'simple' && dedOnQuote && total > 0 && refund.totalRefund > 0) {
     q += `<div style="background:linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);border-radius:10px;padding:14px;border:1px solid #f59e0b;text-align:center;margin-bottom:12px">
       <div style="font-size:12px;color:#92400e;margin-bottom:4px">医療費控除後の実質負担額（参考）</div>
       <div style="font-size:22px;font-weight:700;color:#92400e">¥${fmt(total - refund.totalRefund)}</div>
@@ -1269,7 +1697,7 @@ function render() {
         <div><div class="k">利息</div><div class="v">¥${fmt(loanPlan.fee)}</div></div>
         <div><div class="k">ご返済総額</div><div class="v">¥${fmt(loanPlan.total)}</div></div>
       </div>
-      ${refund.totalRefund > 0 ? `<div class="loan-net"><div class="t">医療費控除の還付・軽減目安を差し引くと</div><div class="v">実質 月々 約¥${fmt(loanNetMonthly(loanPlan, refund))}</div><div class="s">年収${fmt(annualIncome/10000)}万円<span class="kari-badge">仮</span>で試算</div></div>` : ''}
+      ${dedOnQuote && refund.totalRefund > 0 ? `<div class="loan-net"><div class="t">医療費控除の還付・軽減目安を差し引くと</div><div class="v">実質 月々 約¥${fmt(loanNetMonthly(loanPlan, refund))}</div><div class="s">年収${fmt(annualIncome/10000)}万円<span class="kari-badge">仮</span>で試算</div></div>` : ''}
       <div style="font-size:11px;color:#64748b;margin-top:8px;line-height:1.5">※ 金利は審査により決まります（年${LOAN_RATE_RANGE}。審査結果によってはこれを超える場合があります）。金額・回数は目安です。</div>
     </div>`;
   }
@@ -1421,7 +1849,7 @@ function renderLoanTab(loan, loanPlan, refund, items) {
     h += `<div class="loan-card" style="text-align:center">
       <div style="font-size:13px;color:#9f3657">${loanPlan.n}回払い（${fmtMonths(loanPlan.n)}）　月々</div>
       <div class="loan-big">¥${fmt(loanPlan.monthly)}</div>
-      <div style="font-size:12px;color:#b33a5f">1日あたり 約${fmt(Math.round(loanPlan.monthly / 30))}円　／　年利${fmtRate(loanRate)}で試算</div>
+      <div style="font-size:12px;color:#b33a5f">年利${fmtRate(loanRate)}で試算</div>
       <div class="loan-detail">
         <div><div class="k">最終回</div><div class="v">¥${fmt(loanPlan.last)}</div></div>
         <div><div class="k">利息</div><div class="v">¥${fmt(loanPlan.fee)}</div></div>
@@ -1499,10 +1927,7 @@ function renderLoanTab(loan, loanPlan, refund, items) {
     <div style="font-size:12px;color:#64748b;margin-top:8px;line-height:1.6">金利は${LOAN.company}の審査で決まります。年${LOAN_RATE_RANGE}は保証会社がダイレクトワンの場合で、審査結果によって別の保証会社になると、これより高くなることがあります（最大年${fmtRate(LOAN.rateCeil)}）。がん保障特約付きの保険をつけると年0.3%（50歳以上は0.6%）上乗せです。</div>
   </div>`;
 
-  // 見積書に載せる
-  h += `<div class="card"><label style="display:flex;align-items:center;gap:8px;font-size:14px;color:#475569;cursor:pointer">
-    <input type="checkbox" ${loanOnQuote ? 'checked' : ''} onchange="setLoanOnQuote(this.checked)" style="width:18px;height:18px;accent-color:#b33a5f">
-    見積書・比較表・印刷に、デンタルローンのお支払い例を載せる</label></div>`;
+  h += `<div style="font-size:12px;color:#64748b;margin-bottom:10px;padding:8px 10px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px">🖨️ 見積書・印刷にローンを載せるかどうかは、<a href="javascript:void(0)" onclick="switchTab('quote');window.scrollTo(0,0)" style="color:#2a8a7d;font-weight:600">見積書タブ</a>で選べます（いまは「${loanOnQuote ? '載せる' : '載せない'}」）。</div>`;
 
   h += `<div style="font-size:12px;color:#64748b;line-height:1.6">
     ※ ${LOAN.company}「デンタルローンプラス」（固定金利・元利込定額返済）をもとにした目安です。正式な金利・ご返済額・回数は、審査後に${LOAN.company}からのご案内でご確認ください。<br>
@@ -1522,7 +1947,7 @@ function renderPrintView(total, count, refund, loan, loanPlan) {
   let rows = '';
   selectedItems.forEach(item => {
     const teeth = (itemTeethMap[item.id] || []);
-    const teethStr = teeth.length > 0 ? `<div style="font-size:8px;color:#2a8a7d">${teeth.map(t=>toothLabel(t)).join(', ')}</div>` : '';
+    const teethStr = teeth.length > 0 ? `<div style="font-size:8px;color:#2a8a7d">${teethText(item.id, teeth, itemTeethMap)}</div>` : '';
     rows += `<tr><td>${esc(item.name)}${item.custom ? ' <span style="font-size:8px;color:#92400e">[自由]</span>' : ''}${teethStr}</td>
       <td class="center">${item.qty}</td><td class="num">¥${fmt(item.price)}</td><td class="num">¥${fmt(item.price * item.qty)}</td></tr>`;
   });
@@ -1548,6 +1973,12 @@ function renderPrintView(total, count, refund, loan, loanPlan) {
         <tr class="total-row"><td colspan="3" style="text-align:right">税込み合計</td><td class="num">¥${fmt(total)}</td></tr>
       </tbody></table></div></div>`;
 
+  if (dedOnQuote && total > 0 && refund.totalRefund > 0) {
+    pe += `<div class="pe-net-box"><div class="pe-net-label">医療費控除後の実質負担額（参考・年収${fmt(annualIncome/10000)}万円で試算）</div><div class="pe-net-amount">¥${fmt(total - refund.totalRefund)}</div><div class="pe-net-label">還付・軽減目安 −¥${fmt(refund.totalRefund)}</div></div>`;
+  }
+  if (perDayOnQuote && total > 0) {
+    pe += `<div class="pe-perday">${useYears}年使うと考えると　<b>1日あたり 約¥${fmt(perDay(total))}</b>　（1年あたり ¥${fmt(perYear(total))}）　<span style="color:#64748b;font-size:8.5px">※ 治療費を年数で割った目安です</span></div>`;
+  }
   if (loanOnQuote && loanPlan) {
     const parts = [];
     if (loan.down > 0) parts.push('頭金 ¥' + fmt(loan.down));
@@ -1565,7 +1996,13 @@ function renderPrintView(total, count, refund, loan, loanPlan) {
     ※ 追加処置が必要となった場合は別途費用が発生することがあります。</div>`;
   pe += `<div class="pe-footer"><div>有効期限: 発行日より3ヶ月</div><div style="text-align:right">あづみのうえはら おとなこども歯科</div></div>`;
 
-  document.getElementById('print-estimate').innerHTML = pe;
+  const mm = getToothMismatches();
+  if (mm.length > 0) {
+    pe = `<div class="pe-warn"><div style="font-size:18px;font-weight:700;color:#dc2626;margin-bottom:10px">部位の選択がまだのため印刷できません</div>
+      <div style="font-size:13px;margin-bottom:8px">見積書タブの歯式図で、本数と同じ数の部位を選んでください。</div>
+      ${mm.map(x => `<div style="font-size:13px">・${esc(x.item.name)}：本数 ${x.item.qty}本 ／ 部位 ${x.linked}か所</div>`).join('')}</div>`;
+  }
+  setPrintHtml(pe);
 }
 
 function renderPrintViewCompare() {
@@ -1619,6 +2056,23 @@ function renderPrintViewCompare() {
   });
   pe += '</tr>';
 
+  if (dedOnQuote) {
+    pe += `<tr><td>医療費控除後の実質負担額<br><span style="font-size:8px">参考・年収${fmt(annualIncome/10000)}万円で試算</span></td>`;
+    PLANS.forEach(plan => {
+      const { total } = getPlanTotal(plan.id);
+      const rf = calcRefund(total, otherMedical, insuranceReimbursement, annualIncome);
+      pe += total > 0 ? `<td style="color:#92400e;font-weight:700">¥${fmt(total - rf.totalRefund)}<br><span style="font-size:8px;font-weight:400">還付目安 −¥${fmt(rf.totalRefund)}</span></td>` : `<td style="color:#ccc">—</td>`;
+    });
+    pe += '</tr>';
+  }
+  if (perDayOnQuote) {
+    pe += `<tr><td style="color:#5b21b6">1日あたりの目安<br><span style="font-size:8px">${useYears}年使うと考えた場合</span></td>`;
+    PLANS.forEach(plan => {
+      const { total } = getPlanTotal(plan.id);
+      pe += total > 0 ? `<td style="color:#5b21b6;font-weight:700">約¥${fmt(perDay(total))}</td>` : `<td style="color:#ccc">—</td>`;
+    });
+    pe += '</tr>';
+  }
   if (loanOnQuote) {
     pe += `<tr class="compare-loan"><td style="font-weight:600;color:#9f3657">デンタルローン 月々の目安<br><span style="font-size:8px;font-weight:400">${LOAN.company}・年利${fmtRate(loanRate)}で試算</span></td>`;
     PLANS.forEach(plan => {
@@ -1655,7 +2109,7 @@ function renderPrintViewCompare() {
     ※ 本見積は現時点での診断に基づいて作成しております。治療の進行状況やお口の状態の変化により、治療内容および費用が変更となる場合がございます。</div>`;
   pe += `<div class="pe-footer"><div>有効期限: 発行日より3ヶ月</div><div style="text-align:right">あづみのうえはら おとなこども歯科</div></div>`;
 
-  document.getElementById('print-estimate').innerHTML = pe;
+  setPrintHtml(pe);
 }
 
 render();
