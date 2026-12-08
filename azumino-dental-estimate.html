@@ -23,7 +23,7 @@
   .header-actions button:hover { background: rgba(255,255,255,0.25); }
 
   .tabs { display: flex; background: #fff; border-bottom: 2px solid #e2e8f0; }
-  .tab-btn { flex: 1; padding: 12px; border: none; cursor: pointer; font-size: 13px; font-weight: 600; background: #f8fafc; color: #8899a8; border-bottom: 2px solid transparent; margin-bottom: -2px; }
+  .tab-btn { flex: 1; padding: 12px 4px; border: none; cursor: pointer; font-size: 13px; font-weight: 600; background: #f8fafc; color: #8899a8; border-bottom: 2px solid transparent; margin-bottom: -2px; }
   .tab-btn.active { background: #fff; color: #2a8a7d; border-bottom-color: #5cc4b5; }
 
   .content { padding: 16px; max-width: 600px; margin: 0 auto; transition: max-width 0.3s; }
@@ -106,6 +106,57 @@
   .compare-table .col-gold { background: rgba(109,196,181,0.06); }
   .compare-table .col-silver { background: rgba(200,216,224,0.06); }
 
+  /* デンタルローン */
+  .loan-bar { background: linear-gradient(135deg, #fff5f6 0%, #ffe9ec 100%); border-radius: 10px; padding: 12px 16px; margin-bottom: 16px; border: 1px solid #fbcfd6; cursor: pointer; }
+  .loan-card { background: linear-gradient(135deg, #fff5f6 0%, #ffe9ec 100%); border: 1px solid #fbcfd6; border-radius: 10px; padding: 14px 16px; margin-bottom: 12px; }
+  .loan-title { font-size: 13px; color: #c2416a; font-weight: 700; margin-bottom: 8px; }
+  .loan-big { font-size: 28px; font-weight: 700; color: #c2416a; }
+  .loan-count-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+  .loan-count-btn { padding: 8px 2px; border-radius: 8px; border: 1px solid #e2e8f0; background: #fff; cursor: pointer; text-align: center; font-family: inherit; color: #475569; }
+  .loan-count-btn .n { font-size: 15px; font-weight: 700; }
+  .loan-count-btn .m { font-size: 12px; color: #64748b; margin-top: 2px; }
+  .loan-count-btn.active { border: 2px solid #ec8aa0; background: #fff5f6; color: #9f3657; }
+  .loan-count-btn.active .m { color: #c2416a; font-weight: 600; }
+  .loan-count-btn.ng { background: #f1f5f9; color: #94a3b8; cursor: not-allowed; }
+  .loan-count-btn.ng .m { color: #94a3b8; }
+  .loan-detail { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; margin-top: 10px; }
+  .loan-detail > div { background: #fff; border: 1px solid #fde0e5; border-radius: 8px; padding: 6px 4px; }
+  .loan-detail .k { font-size: 12px; color: #64748b; }
+  .loan-detail .v { font-size: 15px; font-weight: 700; color: #475569; }
+  .loan-hi { margin-top: 10px; background: #fffbeb; border: 1px solid #fde68a; border-radius: 8px; padding: 8px 10px; text-align: center; }
+  .loan-hi .t { font-size: 12px; color: #92400e; font-weight: 600; }
+  .loan-hi .v { font-size: 18px; font-weight: 700; color: #92400e; }
+  .loan-hi .s { font-size: 11px; color: #64748b; line-height: 1.5; margin-top: 2px; }
+  .loan-table-wrap { overflow-x: auto; }
+  .loan-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  @media (max-width: 380px) { .loan-table { font-size: 11.5px; } .loan-table td, .loan-table th { padding-left: 2px !important; padding-right: 2px !important; } }
+  .loan-table th { background: #ffe9ec; color: #9f3657; padding: 6px 4px; font-weight: 600; font-size: 12px; border-bottom: 1px solid #fbcfd6; }
+  .loan-table td { padding: 6px 4px; border-bottom: 1px solid #f1f5f9; text-align: right; white-space: nowrap; }
+  .loan-table td:first-child { text-align: center; }
+  .loan-table tr.active td { background: #fff5f6; font-weight: 700; color: #9f3657; }
+  .loan-table tbody tr { cursor: pointer; }
+  .loan-warn { background: #fff7ed; border: 1px solid #fed7aa; color: #9a3412; border-radius: 8px; padding: 10px 12px; font-size: 13px; margin-bottom: 12px; }
+  .compare-table tr.compare-loan td { background: #fff5f6; }
+  .loan-net { margin-top: 10px; background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 8px; padding: 8px 10px; text-align: center; }
+  .loan-net .t { font-size: 12px; color: #15803d; font-weight: 600; }
+  .loan-net .v { font-size: 20px; font-weight: 700; color: #15803d; }
+  .loan-net .s { font-size: 11px; color: #64748b; line-height: 1.5; margin-top: 2px; }
+  .loan-rev-row { display: flex; align-items: center; gap: 8px; padding: 8px 10px; border: 1px solid #e2e8f0; border-radius: 8px; margin-bottom: 6px; background: #fff; }
+  .loan-rev-row.cur { border: 2px solid #ec8aa0; background: #fff5f6; }
+  .loan-rev-row .n { flex: 0 0 48px; font-weight: 700; font-size: 15px; color: #475569; }
+  .loan-rev-row .d { flex: 1; min-width: 0; font-size: 13px; color: #475569; }
+  .loan-rev-row .d b { font-size: 16px; color: #c2416a; }
+  .loan-rev-row button { flex-shrink: 0; padding: 7px 10px; border: 1px solid #f4a3b4; background: #fff; color: #9f3657; border-radius: 6px; font-size: 12px; font-weight: 600; cursor: pointer; font-family: inherit; }
+  .plan-diff { background: linear-gradient(135deg, #fff5f6 0%, #ffe9ec 100%); border: 1px solid #fbcfd6; border-radius: 10px; padding: 12px 14px; margin-bottom: 16px; }
+  .plan-diff-title { font-size: 13px; font-weight: 700; color: #c2416a; }
+  .plan-diff-sub { font-size: 11px; color: #9f3657; margin: 2px 0 8px; }
+  .plan-diff-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; background: #fff; border: 1px solid #fde0e5; border-radius: 8px; padding: 8px 12px; margin-top: 6px; }
+  .plan-diff-row .l { font-size: 13px; font-weight: 600; color: #475569; }
+  .plan-diff-row .l span { display: block; font-size: 11px; font-weight: 400; color: #64748b; margin-top: 2px; }
+  .plan-diff-row .r { text-align: right; flex-shrink: 0; }
+  .plan-diff-row .r b { font-size: 20px; color: #c2416a; }
+  .plan-diff-row .r span { display: block; font-size: 11px; color: #64748b; }
+
   /* ===== 印刷専用 ===== */
   #print-estimate { display: none; }
   @media print {
@@ -144,6 +195,17 @@
     .pe-compare-table td { border: 1px solid #cbd5e1; padding: 4px 6px; text-align: center; }
     .pe-compare-table td:first-child { text-align: left; }
     .pe-compare-table tr.compare-total td { border-top: 2px solid #3a9e8f; font-weight: 700; background: #f0fbf9; }
+    .pe-compare-table tr.compare-loan td { background: #fff5f6; }
+    .pe-loan { border: 1px solid #f4a3b4; border-radius: 6px; padding: 6px 12px; margin-bottom: 8px; background: #fff5f6; }
+    .pe-loan h3 { font-size: 10px; font-weight: 700; color: #9f3657; border-bottom: 1px solid #fbcfd6; padding-bottom: 2px; display: flex; justify-content: space-between; align-items: baseline; }
+    .pe-loan h3 span { font-size: 8px; font-weight: 400; color: #64748b; }
+    .pe-loan-main { text-align: center; font-size: 11px; color: #9f3657; line-height: 1.3; margin-top: 2px; }
+    .pe-loan-main b { font-size: 16px; color: #c2416a; }
+    .pe-loan-sub { text-align: center; font-size: 8.5px; color: #475569; }
+    .pe-diff { border: 1px solid #f4a3b4; border-radius: 6px; padding: 5px 12px; margin-bottom: 8px; background: #fff5f6; font-size: 10px; }
+    .pe-diff h3 { font-size: 10px; font-weight: 700; color: #9f3657; border-bottom: 1px solid #fbcfd6; padding-bottom: 2px; margin-bottom: 3px; }
+    .pe-diff-row { display: flex; justify-content: space-between; padding: 1px 0; }
+    .pe-diff-row b { color: #c2416a; font-size: 12px; }
   }
 </style>
 </head>
@@ -151,7 +213,7 @@
 
 <div class="header">
   <img src="あづみのロゴ.png" alt="あづみのうえはら おとなこども歯科" style="height:72px;margin-bottom:6px">
-  <p>自費診療の費用概算 ＋ 医療費控除シミュレーション</p>
+  <p>自費診療の費用概算 ＋ 医療費控除 ＋ デンタルローン</p>
   <div class="mode-toggle">
     <button class="mode-btn active" onclick="setMode('simple')" id="mode-simple">シンプル</button>
     <button class="mode-btn" onclick="setMode('compare')" id="mode-compare">3プラン比較</button>
@@ -172,6 +234,7 @@
   <div id="page-estimate"></div>
   <div id="page-quote" class="hidden"></div>
   <div id="page-deduction" class="hidden"></div>
+  <div id="page-loan" class="hidden"></div>
 </div>
 
 <div id="print-estimate"></div>
@@ -445,6 +508,179 @@ function getPlanTotal(planId) {
   return { total, count };
 }
 
+// ===== デンタルローン（スルガ銀行 デンタルローンプラス）=====
+// 商品概要説明書（目的別ローン＜カード型＞）より：固定金利／元利込定額返済／定例返済額は毎月3,000円以上（1,000円単位）／返済回数6回以上120回以内
+// ご利用限度額は10万円〜800万円（1万円単位）。お見積書の金額（千円単位は切上げ）まで借りられるので、治療費は全額ローンに組み込める。
+// 計算：毎月の利息＝残高×年利÷12（円未満切捨て）。毎月の返済額（千円単位）から回数が決まり、最終回で残りを精算。
+// ※スルガ銀行パンフレットのご利用例（年利3.8%・30〜150万円・18パターン）と、回数は全件一致、総返済額は±1,000円以内を確認済み
+const LOAN = {
+  company: 'スルガ銀行',
+  rateMin: 3.4,          // 年利の下限（ダイレクトワン保証の場合 3.4〜5.5%）
+  rateMax: 5.5,          // 同 上限
+  rateCeil: 14.0,        // 審査で保証会社が変わった場合の最大
+  minAmount: 100000,     // 限度額10万円以上
+  maxAmount: 8000000,    // 限度額800万円以下
+  limitUnit: 10000,      // 限度額は1万円単位（見積金額を切上げ）
+  payUnit: 1000,         // 毎月の返済額は1,000円単位
+  minMonthly: 3000,      // 毎月3,000円以上
+  minCount: 6,           // 6回以上
+  maxCount: 120,         // 120回以内
+  counts: [6,12,18,24,30,36,48,60,72,84,96,108,120], // 回数の目安ボタン
+};
+const LOAN_RATE_PRESETS = [3.4, 3.8, 4.5, 5.5];
+const fmtRate = (v) => String(Math.round(v * 100) / 100) + '%';
+const LOAN_RATE_RANGE = LOAN.rateMin + '〜' + fmtRate(LOAN.rateMax);
+let loanRate = LOAN.rateMin;  // 試算に使う年利
+let loanMonthly = null;      // null = おまかせ（希望額くらいで最短になる返済額を自動選択）／数値 = 手動で選んだ毎月の返済額
+let loanBudget = 10000;      // 月々のご希望額
+const LOAN_BUDGET_TOLERANCE = 0.10; // ご希望額を10%まで超えてもよい（返済額は千円単位。1万円なら11,000円まで＝短い回数を優先）
+let loanDownMode = 'none';   // none | custom
+let loanDownCustom = 0;
+let loanOnQuote = true;
+
+const ceilPay = (v) => Math.max(LOAN.minMonthly, Math.ceil(v / LOAN.payUnit) * LOAN.payUnit);
+const loanLimit = (principal) => Math.ceil(principal / LOAN.limitUnit) * LOAN.limitUnit; // ご利用限度額（1万円単位に切上げ）
+function loanEligible(principal) { const lim = loanLimit(principal); return principal > 0 && lim >= LOAN.minAmount && lim <= LOAN.maxAmount; }
+// 毎月monthly円ずつ返済した場合の回数・最終回・利息
+function simLoan(principal, monthly, rate) {
+  if (rate === undefined) rate = loanRate;
+  if (principal <= 0 || monthly <= 0) return { n: 0, monthly, last: 0, fee: 0, total: 0, ok: false };
+  let bal = principal, n = 0, fee = 0, last = monthly;
+  while (bal > 0 && n < 400) {
+    const it = Math.floor(bal * rate / 1200);
+    if (it >= monthly) { n = 999; break; }            // 利息のほうが多く、返済が進まない
+    fee += it; n++;
+    if (bal + it <= monthly) { last = bal + it; bal = 0; }
+    else {
+      bal -= (monthly - it);
+      if (bal > 0 && bal < LOAN.payUnit) { last = monthly + bal; bal = 0; } // 1,000円未満の残りは最終回にまとめる
+    }
+  }
+  const ok = loanEligible(principal) && monthly >= LOAN.minMonthly && n >= LOAN.minCount && n <= LOAN.maxCount;
+  return { n, monthly, last, fee, total: principal + fee, ok };
+}
+// 元利均等の月額（理論値）
+function pmt(principal, n, rate) { const r = rate / 1200; return principal * r / (1 - Math.pow(1 + r, -n)); }
+// n回以内で終わる、いちばん低い毎月の返済額（千円単位）
+function planForCount(principal, n, rate) {
+  if (rate === undefined) rate = loanRate;
+  if (principal <= 0) return simLoan(0, 0, rate);
+  let m = ceilPay(pmt(principal, n, rate));
+  let p = simLoan(principal, m, rate);
+  while (p.n > n && m < principal * 2) { m += LOAN.payUnit; p = simLoan(principal, m, rate); }
+  return p;
+}
+function getLoanSummary(items) {
+  let base = 0;
+  for (const it of items) base += it.price * it.qty;
+  const down = loanDownMode === 'custom' ? Math.min(Math.max(0, loanDownCustom), base) : 0;
+  const principal = Math.max(0, base - down);   // 治療費は端数も含めて全額ローンに組み込める
+  const limit = loanLimit(principal);
+  const overMax = limit > LOAN.maxAmount;
+  const eligible = loanEligible(principal);
+  // 回数の目安ごとのプラン（同じ返済額になるものはまとめる）
+  const plans = [];
+  if (eligible) LOAN.counts.forEach(n => { const p = planForCount(principal, n); if (p.ok && !plans.some(x => x.monthly === p.monthly)) plans.push(p); });
+  // おまかせ：希望額くらい（＋10%まで）に収まる、いちばん高い返済額＝いちばん短い回数
+  let autoPlan = null, withinBudget = null;
+  if (eligible) {
+    const lo = planForCount(principal, LOAN.maxCount);   // いちばん月々が低いプラン
+    const hiP = planForCount(principal, LOAN.minCount);  // いちばん回数が短いプラン
+    const cap = Math.floor(loanBudget * (1 + LOAN_BUDGET_TOLERANCE) / LOAN.payUnit) * LOAN.payUnit;
+    if (lo.ok && cap >= lo.monthly) {
+      const p = simLoan(principal, Math.min(cap, hiP.ok ? hiP.monthly : cap));
+      if (p.ok) withinBudget = p;
+    }
+    autoPlan = withinBudget || (lo.ok ? lo : null);
+  }
+  let manual = null;
+  if (loanMonthly && eligible) { const p = simLoan(principal, loanMonthly); if (p.ok) manual = p; }
+  const sel = manual || autoPlan;
+  if (sel && !plans.some(x => x.monthly === sel.monthly)) { plans.push(sel); }
+  plans.sort((a, b) => b.monthly - a.monthly);
+  // 金利が上限（5.5%）になった場合：同じ月々で回数がどうなるか
+  let hi = null;
+  if (sel && loanRate < LOAN.rateMax) { hi = simLoan(principal, sel.monthly, LOAN.rateMax); if (!hi.ok) hi = planForCount(principal, LOAN.maxCount, LOAN.rateMax); }
+  return { base, down, principal, limit, plans, sel, hi, isAuto: !manual, withinBudget, overMax, eligible };
+}
+// 医療費控除の還付を差し引いた「実質の月々」（目安）
+function loanNetMonthly(plan, refund) { return Math.max(0, Math.round((plan.total - refund.totalRefund) / plan.n)); }
+// 頭金の逆算：月々budget以内（千円単位）で、n回以内に終わるための最小の頭金（1万円単位）
+function calcDownForBudget(base, n, budget) {
+  const m = Math.floor(budget / LOAN.payUnit) * LOAN.payUnit;
+  if (m < LOAN.minMonthly) return { n, ok: false };
+  const r = loanRate / 1200;
+  const pmax = m * (1 - Math.pow(1 + r, -n)) / r;
+  let down = Math.max(0, Math.ceil((base - pmax) / 10000) * 10000 - 10000);
+  let plan = simLoan(base - down, m);
+  while (down < base && plan.n > n) { down += 10000; plan = simLoan(base - down, m); }
+  if (down >= base) return { n, ok: false };
+  // 頭金なしで収まる場合は、月々をそのままに実際の回数を返す
+  return { n, down, principal: base - down, plan, ok: plan.ok };
+}
+function applyLoanDown(monthly, down) {
+  loanDownMode = down > 0 ? 'custom' : 'none';
+  loanDownCustom = down; loanMonthly = monthly; render();
+}
+// 3プラン比較：同じ回数（の目安）にそろえたときの「月々の差」
+function getPlanLoanDiff() {
+  const ps = PLANS.map(pl => ({ plan: pl, s: getLoanSummary(planItems[pl.id]) })).filter(x => x.s.eligible && x.s.sel);
+  if (ps.length < 2) return null;
+  ps.sort((a, b) => a.s.principal - b.s.principal);
+  const target = ps[ps.length - 1].s.sel.n; // いちばん高いプランで選ばれている回数
+  const rows = ps.map(x => ({ plan: x.plan, principal: x.s.principal, ownN: x.s.sel.n, ownMonthly: x.s.sel.monthly, within: x.s.isAuto && !!x.s.withinBudget, monthly: planForCount(x.s.principal, target).monthly }));
+  const pairs = [];
+  for (let i = 1; i < rows.length; i++) {
+    const a = rows[i - 1], b = rows[i];
+    if (b.principal > a.principal && b.monthly > a.monthly) pairs.push({ from: a, to: b, dTotal: b.principal - a.principal, dMonthly: b.monthly - a.monthly });
+  }
+  if (pairs.length === 0) return null;
+  return { n: target, rows, pairs, all: rows.length === PLANS.length };
+}
+function fmtMonths(m) { const y = Math.floor(m / 12), r = m % 12; return (y > 0 ? y + '年' : '') + (r > 0 ? r + 'か月' : ''); }
+// 月々をご希望額くらいにそろえたときの「お支払い期間の差」
+function planPeriodText(p) {
+  if (!(p.from.within && p.to.within)) return '';
+  const d = p.to.ownN - p.from.ownN;
+  return `月々¥${fmt(loanBudget)}くらいにそろえると：${p.from.ownN}回 → ${p.to.ownN}回` + (d > 0 ? `（お支払い期間 ＋${fmtMonths(d)}）` : '（回数はほぼ同じ）');
+}
+function buildPlanDiffBox() {
+  if (!loanOnQuote) return '';
+  const d = getPlanLoanDiff();
+  if (!d) return '';
+  let h = `<div class="plan-diff"><div class="plan-diff-title">💡 プランの差を「月々」で見ると</div>
+    <div class="plan-diff-sub">${d.all ? '3プランとも' : 'どちらも'}同じ ${d.n}回くらいでそろえた場合（デンタルローン・年利${fmtRate(loanRate)}で試算）</div>`;
+  d.pairs.forEach(p => {
+    h += `<div class="plan-diff-row">
+      <div class="l">${p.from.plan.icon} ${p.from.plan.label} → ${p.to.plan.icon} ${p.to.plan.label}<span>月々 ¥${fmt(p.from.monthly)} → ¥${fmt(p.to.monthly)}</span></div>
+      <div class="r"><b>月々 ＋¥${fmt(p.dMonthly)}</b><span>1日あたり 約＋¥${fmt(Math.round(p.dMonthly / 30))}　／　総額の差 ¥${fmt(p.dTotal)}</span></div>
+    </div>`;
+    const pt = planPeriodText(p);
+    if (pt) h += `<div style="font-size:12px;color:#9f3657;padding:4px 12px 0">↳ ${pt}</div>`;
+  });
+  h += `</div>`;
+  return h;
+}
+function setLoanMonthly(v) { loanMonthly = v; render(); }
+function setLoanMonthlyCustom(v) {
+  const m = Math.round(Number(v) / LOAN.payUnit) * LOAN.payUnit;
+  const p = simLoan(getLoanSummary(currentItems()).principal, m);
+  if (!(m >= LOAN.minMonthly)) { showToast('毎月の返済額は3,000円以上・1,000円単位です'); render(); return; }
+  if (!p.ok) { showToast(p.n > LOAN.maxCount ? 'この金額だと' + LOAN.maxCount + '回を超えてしまいます' : 'この金額だと' + LOAN.minCount + '回より短くなります'); render(); return; }
+  loanMonthly = m; render();
+}
+function setLoanAuto() { loanMonthly = null; render(); }
+function setLoanBudget(v) { loanBudget = v > 0 ? Math.floor(v) : 10000; loanMonthly = null; render(); }
+function setLoanRate(v) {
+  v = Number(v);
+  if (!(v > 0)) v = LOAN.rateMin;
+  loanRate = Math.round(Math.min(LOAN.rateCeil, Math.max(LOAN.rateMin, v)) * 100) / 100;
+  render();
+}
+function setLoanDownMode(m) { loanDownMode = m; render(); }
+function setLoanDownCustom(v) { loanDownCustom = Math.max(0, Math.floor(v || 0)); render(); }
+function setLoanOnQuote(v) { loanOnQuote = v; render(); }
+
 // ===== Mode switching =====
 function setMode(m) {
   if (m === mode) return;
@@ -521,6 +757,7 @@ function resetAll() {
   memo = '';
   annualIncome = 7000000; otherMedical = 0; insuranceReimbursement = 0;
   customCounter = 0; activeTooth = null; openCategories = {};
+  loanRate = LOAN.rateMin; loanMonthly = null; loanBudget = 10000; loanDownMode = 'none'; loanDownCustom = 0; loanOnQuote = true;
   planItems = { platinum: [], gold: [], silver: [] };
   planTeethMap = { platinum: {}, gold: {}, silver: {} };
   planSelectedTeeth = { platinum: new Set(), gold: new Set(), silver: new Set() };
@@ -583,6 +820,7 @@ function getState() {
     mode, activePlan, patientName, doctorName, planDate, memo,
     selectedItems: JSON.parse(JSON.stringify(selectedItems)),
     annualIncome, otherMedical, insuranceReimbursement, customCounter,
+    loanRate, loanMonthly, loanBudget, loanDownMode, loanDownCustom, loanOnQuote,
     selectedTeeth: Array.from(selectedTeeth),
     itemTeethMap: JSON.parse(JSON.stringify(itemTeethMap)),
     planItems: {
@@ -610,6 +848,10 @@ function loadState(s) {
   annualIncome = s.annualIncome || 7000000; otherMedical = s.otherMedical || 0;
   insuranceReimbursement = s.insuranceReimbursement || 0;
   customCounter = s.customCounter || 0;
+  loanRate = (s.loanRate >= LOAN.rateMin && s.loanRate <= LOAN.rateCeil) ? s.loanRate : LOAN.rateMin;
+  loanMonthly = (s.loanMonthly >= LOAN.minMonthly) ? s.loanMonthly : null; loanBudget = s.loanBudget || 10000;
+  loanDownMode = s.loanDownMode === 'custom' ? 'custom' : 'none';
+  loanDownCustom = s.loanDownCustom || 0; loanOnQuote = s.loanOnQuote !== false;
   selectedTeeth = new Set(s.selectedTeeth || []);
   itemTeethMap = s.itemTeethMap || {};
   activeTooth = null;
@@ -700,7 +942,7 @@ function closeModal() { document.getElementById('modal-root').innerHTML = ''; }
 // ===== タブ切替 =====
 function switchTab(tab) {
   currentTab = tab;
-  const allTabs = ['estimate', 'quote', 'deduction'];
+  const allTabs = ['estimate', 'quote', 'deduction', 'loan'];
   allTabs.forEach(t => {
     const page = document.getElementById('page-' + t);
     if (page) page.classList.toggle('hidden', tab !== t);
@@ -715,6 +957,7 @@ function renderTabs() {
       { id: 'estimate', label: '補綴を選ぶ' },
       { id: 'quote', label: '見積書' },
       { id: 'deduction', label: '医療費控除' },
+      { id: 'loan', label: 'ローン' },
     ];
     tabs.forEach(t => {
       h += `<button class="tab-btn ${currentTab === t.id ? 'active' : ''}" onclick="switchTab('${t.id}')" id="tab-${t.id}">${t.label}</button>`;
@@ -724,6 +967,7 @@ function renderTabs() {
       { id: 'estimate', label: 'プラン編集・比較' },
       { id: 'quote', label: '見積書' },
       { id: 'deduction', label: '医療費控除' },
+      { id: 'loan', label: 'ローン' },
     ];
     tabs.forEach(t => {
       h += `<button class="tab-btn ${currentTab === t.id ? 'active' : ''}" onclick="switchTab('${t.id}')" id="tab-${t.id}">${t.label}</button>`;
@@ -747,6 +991,8 @@ function buildPlanCards() {
       h += `<div class="plan-card-detail">還付: -¥${fmt(refund.totalRefund)}</div>`;
       h += `<div class="plan-card-detail">実質: ¥${fmt(total - refund.totalRefund)}</div>`;
     }
+    const pl = getLoanSummary(planItems[plan.id]);
+    if (loanOnQuote && pl.eligible && pl.sel) h += `<div class="plan-card-detail">💳 月々 ¥${fmt(pl.sel.monthly)}（${pl.sel.n}回）</div>`;
     h += `<div class="plan-card-detail">${count}箇所</div>`;
     h += `</div>`;
   });
@@ -815,7 +1061,19 @@ function buildCompareTable() {
   });
   h += '</tr>';
 
+  if (loanOnQuote) {
+    h += `<tr class="compare-loan"><td style="color:#9f3657">💳 デンタルローン<br><span style="font-size:10px;font-weight:400">月々の目安（年利${fmtRate(loanRate)}）</span></td>`;
+    PLANS.forEach(plan => {
+      const pl = getLoanSummary(planItems[plan.id]);
+      h += (pl.eligible && pl.sel)
+        ? `<td style="font-weight:700;color:#c2416a">¥${fmt(pl.sel.monthly)}<br><span style="font-size:10px;font-weight:400;color:#9f3657">${pl.sel.n}回払い</span></td>`
+        : `<td style="color:#cbd5e1">—</td>`;
+    });
+    h += '</tr>';
+  }
+
   h += '</tbody></table>';
+  h += buildPlanDiffBox();
   return h;
 }
 
@@ -826,6 +1084,8 @@ function render() {
   const refund = calcRefund(total, otherMedical, insuranceReimbursement, annualIncome);
   const items = currentItems();
   const curMemo = currentMemo();
+  const loan = getLoanSummary(items);
+  const loanPlan = loan.eligible ? loan.sel : null;
 
   // ===== 補綴を選ぶ / プラン編集タブ =====
   let est = '';
@@ -852,6 +1112,15 @@ function render() {
       <div style="display:flex;justify-content:space-between;align-items:center">
         <div><div style="font-size:11px;color:#3a9e8f;font-weight:600">医療費控除後の実質負担額</div><div style="font-size:22px;font-weight:700;color:#1a6b5f">¥${fmt(total - refund.totalRefund)}</div></div>
         <div style="text-align:right"><div style="font-size:11px;color:#3a9e8f;font-weight:600">還付・軽減目安</div><div style="font-size:18px;font-weight:700;color:#e67e22">−¥${fmt(refund.totalRefund)}</div></div>
+      </div>
+    </div>`;
+  }
+
+  if (loanPlan) {
+    est += `<div class="loan-bar" onclick="switchTab('loan')">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <div><div style="font-size:12px;color:#c2416a">💳 デンタルローンなら</div><div style="font-size:22px;font-weight:700;color:#c2416a">月々 ¥${fmt(loanPlan.monthly)} <span style="font-size:14px">× ${loanPlan.n}回</span></div><div style="font-size:10px;color:#b33a5f">年利${fmtRate(loanRate)}で試算${loan.down > 0 ? '　／　頭金 ¥' + fmt(loan.down) : ''}</div></div>
+        <div style="text-align:right;font-size:12px;color:#b33a5f;flex-shrink:0">月々・回数を変える ›</div>
       </div>
     </div>`;
   }
@@ -985,6 +1254,25 @@ function render() {
     </div>`;
   }
 
+  // デンタルローン (simple mode)
+  if (mode === 'simple' && loanOnQuote && loanPlan) {
+    q += `<div class="loan-card">
+      <div class="loan-title">💳 お支払い方法の例（${LOAN.company} デンタルローン）</div>
+      ${loan.down > 0 ? `<div class="row" style="font-size:13px"><span>頭金</span><span>¥${fmt(loan.down)}</span></div>` : ''}
+      <div class="row" style="font-size:13px"><span>ローンご利用額</span><span style="font-weight:600">¥${fmt(loan.principal)}</span></div>
+      <div style="text-align:center;margin:8px 0 2px;font-size:13px;color:#9f3657">${loanPlan.n}回払い　月々</div>
+      <div style="text-align:center" class="loan-big">¥${fmt(loanPlan.monthly)}</div>
+      <div style="text-align:center;font-size:12px;color:#b33a5f">年利${fmtRate(loanRate)}で試算</div>
+      <div class="loan-detail" style="text-align:center">
+        <div><div class="k">最終回</div><div class="v">¥${fmt(loanPlan.last)}</div></div>
+        <div><div class="k">利息</div><div class="v">¥${fmt(loanPlan.fee)}</div></div>
+        <div><div class="k">ご返済総額</div><div class="v">¥${fmt(loanPlan.total)}</div></div>
+      </div>
+      ${refund.totalRefund > 0 ? `<div class="loan-net"><div class="t">医療費控除の還付・軽減目安を差し引くと</div><div class="v">実質 月々 約¥${fmt(loanNetMonthly(loanPlan, refund))}</div><div class="s">年収${fmt(annualIncome/10000)}万円<span class="kari-badge">仮</span>で試算</div></div>` : ''}
+      <div style="font-size:11px;color:#64748b;margin-top:8px;line-height:1.5">※ 金利は審査により決まります（年${LOAN_RATE_RANGE}。審査結果によってはこれを超える場合があります）。金額・回数は目安です。</div>
+    </div>`;
+  }
+
   // メモ
   q += `<div class="card"><h4 style="margin:0 0 8px;font-size:14px;color:#475569">備考・メモ</h4>
     <div class="est-memo"><textarea placeholder="治療に関する備考やメモを入力" oninput="setMemo(this.value)">${esc(curMemo)}</textarea></div></div>`;
@@ -1080,15 +1368,150 @@ function render() {
 
   document.getElementById('page-deduction').innerHTML = ded;
 
+  // ===== デンタルローンタブ =====
+  document.getElementById('page-loan').innerHTML = renderLoanTab(loan, loanPlan, refund, items);
+
   // ===== 印刷用見積書 =====
   if (mode === 'compare') {
     renderPrintViewCompare();
   } else {
-    renderPrintView(total, count, refund);
+    renderPrintView(total, count, refund, loan, loanPlan);
   }
 }
 
-function renderPrintView(total, count, refund) {
+function renderLoanTab(loan, loanPlan, refund, items) {
+  let h = '';
+  const planInfo = mode === 'compare' ? PLANS.find(p => p.id === activePlan) : null;
+  if (mode === 'compare') h += buildPlanCards();
+  const minMan = fmt(LOAN.minAmount / 10000), maxMan = fmt(LOAN.maxAmount / 10000);
+
+  // ご利用額
+  h += `<div class="loan-card">
+    <div class="loan-title">💳 ${LOAN.company} デンタルローン（年利${LOAN_RATE_RANGE}）${planInfo ? '　' + planInfo.icon + ' ' + planInfo.label : ''}</div>
+    <div style="display:flex;flex-direction:column;gap:3px;font-size:14px">
+      <div class="row"><span>治療費（税込）</span><span style="font-weight:600">¥${fmt(loan.base)}</span></div>
+      <div class="row"><span>− 頭金</span><span>¥${fmt(loan.down)}</span></div>
+      <div class="row" style="border-top:2px solid #f4a3b4;padding-top:6px;margin-top:4px"><span style="font-weight:700;color:#9f3657">ローンご利用額</span><span style="font-weight:700;font-size:18px;color:#c2416a">¥${fmt(loan.principal)}</span></div>
+      ${loan.eligible && loan.limit !== loan.principal ? `<div style="font-size:11px;color:#64748b;text-align:right">お申込みの限度額は1万円単位のため ¥${fmt(loan.limit)}（治療費は全額ローンに入ります）</div>` : ''}
+    </div>
+    ${items.length === 0 ? '<div style="font-size:13px;color:#64748b;margin-top:6px">「' + (mode === 'compare' ? 'プラン編集・比較' : '補綴を選ぶ') + '」タブで項目を追加してください</div>' : ''}
+  </div>`;
+
+  if (items.length > 0 && loan.overMax) {
+    h += `<div class="loan-warn">ローンご利用額が上限の${maxMan}万円を超えています。頭金を入れて、ご利用額を${maxMan}万円以下にしてください。</div>`;
+  } else if (items.length > 0 && !loan.eligible) {
+    h += `<div class="loan-warn">ローンご利用額が${minMan}万円に届かないため、デンタルローンはご利用いただけません（限度額${minMan}万円〜${maxMan}万円）。</div>`;
+  }
+
+  // 月々のご希望額（おまかせ）
+  const bb = (v) => `<button class="preset-btn ${loanBudget === v ? 'active' : ''}" onclick="setLoanBudget(${v})">¥${fmt(v)}</button>`;
+  const capShow = Math.floor(loanBudget * (1 + LOAN_BUDGET_TOLERANCE) / LOAN.payUnit) * LOAN.payUnit;
+  h += `<div class="card"><h4 style="margin:0 0 10px;font-size:15px;color:#475569">月々のご希望額</h4>
+    <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px">${bb(5000)}${bb(10000)}${bb(15000)}${bb(20000)}${bb(30000)}</div>
+    <div style="display:flex;align-items:center;gap:8px"><input type="number" class="input-field" style="flex:0 0 140px" value="${loanBudget}" onchange="setLoanBudget(Number(this.value))" step="1000"><span style="font-size:14px;color:#475569">円くらい</span></div>
+    <div style="font-size:12px;color:#64748b;margin-top:8px">「月々いくらくらいなら無理がないですか？」とお聞きして入力してください。毎月の返済額は1,000円単位（3,000円以上）で、ご希望額くらいでいちばん短い回数になる金額を自動で選びます。利息を抑えるため、ご希望額を少し超えても（¥${fmt(capShow)}まで）短い回数を優先します。</div>
+    ${loanPlan ? (loan.isAuto
+      ? `<div style="margin-top:10px;padding:8px 10px;background:#fff5f6;border:1px solid #fbcfd6;border-radius:8px;font-size:14px;color:#9f3657">${loan.withinBudget ? `おまかせ：<b>月々¥${fmt(loanPlan.monthly)} × ${loanPlan.n}回</b>（${fmtMonths(loanPlan.n)}）` : `ご希望額くらいでは${LOAN.maxCount}回以内に収まりません。いちばん月々が低い <b>月々¥${fmt(loanPlan.monthly)} × ${loanPlan.n}回</b> を表示しています。頭金を入れると月々を下げられます（下の「頭金の逆算」）`}</div>`
+      : `<div style="margin-top:10px;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 10px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;font-size:14px;color:#475569"><span>手動で選んでいます（月々¥${fmt(loanPlan.monthly)} × ${loanPlan.n}回）</span><button onclick="setLoanAuto()" style="padding:6px 12px;border:1px solid #f4a3b4;background:#fff;color:#9f3657;border-radius:6px;font-size:13px;font-weight:600;cursor:pointer;font-family:inherit;flex-shrink:0">おまかせに戻す</button></div>`) : ''}
+  </div>`;
+
+  // 選んだ内容の内訳
+  if (loanPlan) {
+    h += `<div class="loan-card" style="text-align:center">
+      <div style="font-size:13px;color:#9f3657">${loanPlan.n}回払い（${fmtMonths(loanPlan.n)}）　月々</div>
+      <div class="loan-big">¥${fmt(loanPlan.monthly)}</div>
+      <div style="font-size:12px;color:#b33a5f">1日あたり 約${fmt(Math.round(loanPlan.monthly / 30))}円　／　年利${fmtRate(loanRate)}で試算</div>
+      <div class="loan-detail">
+        <div><div class="k">最終回</div><div class="v">¥${fmt(loanPlan.last)}</div></div>
+        <div><div class="k">利息</div><div class="v">¥${fmt(loanPlan.fee)}</div></div>
+        <div><div class="k">ご返済総額</div><div class="v">¥${fmt(loanPlan.total)}</div></div>
+      </div>
+      ${loan.hi ? `<div class="loan-hi"><div class="t">金利が${fmtRate(LOAN.rateMax)}になった場合</div><div class="v">月々 ¥${fmt(loan.hi.monthly)} × ${loan.hi.n}回${loan.hi.monthly === loanPlan.monthly && loan.hi.n > loanPlan.n ? `<span style="font-size:12px;font-weight:600">（＋${loan.hi.n - loanPlan.n}回）</span>` : ''}</div><div class="s">利息 ¥${fmt(loan.hi.fee)}（＋¥${fmt(loan.hi.fee - loanPlan.fee)}）　／　ご返済総額 ¥${fmt(loan.hi.total)}</div></div>` : ''}
+      ${refund.totalRefund > 0 ? `<div class="loan-net"><div class="t">医療費控除の還付・軽減目安 −¥${fmt(refund.totalRefund)} を差し引くと</div><div class="v">実質 月々 約¥${fmt(loanNetMonthly(loanPlan, refund))}</div>
+        <div class="s">（ご返済総額 ¥${fmt(loanPlan.total)} − 還付・軽減目安 ¥${fmt(refund.totalRefund)}）÷ ${loanPlan.n}回　／　年収${fmt(annualIncome/10000)}万円<span class="kari-badge">仮</span>で試算<br>還付は確定申告のあとにまとめて戻ります。毎月のご返済は ¥${fmt(loanPlan.monthly)} のままです。</div></div>` : ''}
+    </div>`;
+  }
+
+  // 月々の返済額を選ぶ
+  const isCustomPay = !!(loanPlan && !loan.isAuto);
+  h += `<div class="card"><h4 style="margin:0 0 10px;font-size:15px;color:#475569">月々の返済額と回数</h4>`;
+  if (loan.plans.length > 0) {
+    h += `<div class="loan-count-grid">`;
+    loan.plans.forEach(p => {
+      h += `<button class="loan-count-btn ${loanPlan && p.monthly === loanPlan.monthly ? 'active' : ''}" onclick="setLoanMonthly(${p.monthly})"><div class="n">¥${fmt(p.monthly)}</div><div class="m">${p.n}回</div></button>`;
+    });
+    h += `</div>
+    <div style="display:flex;align-items:center;gap:8px;margin-top:10px"><span style="font-size:13px;color:#475569;flex-shrink:0">金額を入力</span><input type="number" class="input-field" style="flex:0 0 120px" value="${isCustomPay ? loanPlan.monthly : ''}" onchange="setLoanMonthlyCustom(this.value)" min="${LOAN.minMonthly}" step="${LOAN.payUnit}" placeholder="例 12000"><span style="font-size:13px;color:#475569">円／月</span></div>`;
+  } else {
+    h += `<div style="font-size:13px;color:#94a3b8">ご利用額が条件に合うと、ここに候補が出ます。</div>`;
+  }
+  h += `<div style="font-size:12px;color:#64748b;margin-top:6px">毎月の返済額（1,000円単位・3,000円以上）を決めると、回数（${LOAN.minCount}〜${LOAN.maxCount}回）が決まります。</div></div>`;
+
+  // 頭金
+  const db = (m, label, sub) => `<button class="preset-btn ${loanDownMode === m ? 'active' : ''}" onclick="setLoanDownMode('${m}')"><div>${label}</div><div style="font-size:12px;font-weight:400;color:#64748b">${sub}</div></button>`;
+  h += `<div class="card"><h4 style="margin:0 0 10px;font-size:15px;color:#475569">頭金</h4>
+    <div style="display:flex;flex-wrap:wrap;gap:6px">
+      ${db('none', '頭金なし', '全額ローン')}
+      ${db('custom', '金額を入力', '一部を現金・カードで')}
+    </div>
+    ${loanDownMode === 'custom' ? `<div style="display:flex;align-items:center;gap:8px;margin-top:8px"><input type="number" class="input-field" style="flex:1" value="${loanDownCustom}" onchange="setLoanDownCustom(Number(this.value)||0)" placeholder="0" step="10000"><span style="font-size:13px;color:#64748b">円</span></div>` : ''}
+  </div>`;
+
+  // 頭金の逆算
+  if (loanEligible(loan.base)) {
+    const budM = Math.floor(loanBudget / LOAN.payUnit) * LOAN.payUnit;
+    h += `<div class="card"><h4 style="margin:0 0 4px;font-size:15px;color:#475569">🔁 頭金の逆算</h4>
+      <div style="font-size:12px;color:#64748b;margin-bottom:10px">月々 <b style="color:#c2416a">¥${fmt(budM)}</b> で、それぞれの期間内に払い終えるために必要な頭金です（1万円単位・年利${fmtRate(loanRate)}）。ご希望額は上の欄で変えられます。</div>`;
+    const revNg = []; let zeroShown = false;
+    [24, 36, 48, 60, 84, 120].forEach(n => {
+      const rv = calcDownForBudget(loan.base, n, loanBudget);
+      if (!rv.ok) { revNg.push(n); return; }
+      if (rv.down === 0) { if (zeroShown) return; zeroShown = true; }
+      const cur = loanPlan && loanPlan.monthly === rv.plan.monthly && loan.down === rv.down;
+      h += `<div class="loan-rev-row ${cur ? 'cur' : ''}"><div class="n">${rv.down === 0 ? rv.plan.n + '回' : n + '回<span style="display:block;font-size:10px;font-weight:400;color:#94a3b8">以内</span>'}</div>
+        <div class="d">${rv.down === 0 ? `<b>頭金なし</b>でOK` : `頭金 <b>¥${fmt(rv.down)}</b>`}<br><span style="font-size:12px;color:#64748b">月々 ¥${fmt(rv.plan.monthly)} × ${rv.plan.n}回　／　ご利用額 ¥${fmt(rv.principal)}</span></div>
+        ${cur ? '<span style="font-size:12px;font-weight:600;color:#9f3657;flex-shrink:0">選択中</span>' : `<button onclick="applyLoanDown(${rv.plan.monthly},${rv.down})">この内容にする</button>`}</div>`;
+    });
+    if (revNg.length > 0) h += `<div style="font-size:12px;color:#94a3b8;margin-top:4px">${revNg.join('・')}回以内は、この月々ではご利用条件（限度額${minMan}万円以上・${LOAN.minCount}回以上）に合わないため組めません。</div>`;
+    h += `</div>`;
+  }
+
+  // 返済額ごとの比較表
+  if (loan.eligible && loan.plans.length > 0) {
+    const showHi = loanRate < LOAN.rateMax;
+    h += `<div class="card"><h4 style="margin:0 0 10px;font-size:15px;color:#475569">月々の返済額ごとの比較<span style="font-size:12px;font-weight:400;color:#64748b">（年利${fmtRate(loanRate)}）</span></h4>
+      <div class="loan-table-wrap"><table class="loan-table"><thead><tr><th>月々</th><th>回数</th><th>利息</th><th>ご返済総額</th>${showHi ? `<th>${fmtRate(LOAN.rateMax)}なら</th>` : ''}</tr></thead><tbody>`;
+    loan.plans.forEach(p => {
+      const cls = loanPlan && p.monthly === loanPlan.monthly ? 'active' : '';
+      let hiTxt = '';
+      if (showHi) { const hp = simLoan(loan.principal, p.monthly, LOAN.rateMax); hiTxt = `<td style="color:#92400e">${hp.n <= LOAN.maxCount ? hp.n + '回' : LOAN.maxCount + '回超'}</td>`; }
+      h += `<tr class="${cls}" onclick="setLoanMonthly(${p.monthly})"><td>¥${fmt(p.monthly)}</td><td>${p.n}回</td><td>¥${fmt(p.fee)}</td><td>¥${fmt(p.total)}</td>${hiTxt}</tr>`;
+    });
+    h += `</tbody></table></div></div>`;
+  }
+
+  // 金利
+  const rb = (v) => `<button class="preset-btn ${loanRate === v ? 'active' : ''}" onclick="setLoanRate(${v})"><div>${fmtRate(v)}</div><div style="font-size:11px;font-weight:400;color:#64748b">${v === LOAN.rateMin ? '下限' : (v === LOAN.rateMax ? '上限' : (v === 4.5 ? '参考' : (v === 3.8 ? 'パンフ例' : '&nbsp;')))}</div></button>`;
+  h += `<div class="card"><h4 style="margin:0 0 10px;font-size:15px;color:#475569">金利（年利・固定）</h4>
+    <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px">${LOAN_RATE_PRESETS.map(rb).join('')}</div>
+    <div style="display:flex;align-items:center;gap:8px"><input type="number" class="input-field" style="flex:0 0 110px" value="${loanRate}" onchange="setLoanRate(this.value)" step="0.1" min="${LOAN.rateMin}" max="${LOAN.rateCeil}"><span style="font-size:14px;color:#475569">% で試算</span></div>
+    <div style="font-size:12px;color:#64748b;margin-top:8px;line-height:1.6">金利は${LOAN.company}の審査で決まります。年${LOAN_RATE_RANGE}は保証会社がダイレクトワンの場合で、審査結果によって別の保証会社になると、これより高くなることがあります（最大年${fmtRate(LOAN.rateCeil)}）。がん保障特約付きの保険をつけると年0.3%（50歳以上は0.6%）上乗せです。</div>
+  </div>`;
+
+  // 見積書に載せる
+  h += `<div class="card"><label style="display:flex;align-items:center;gap:8px;font-size:14px;color:#475569;cursor:pointer">
+    <input type="checkbox" ${loanOnQuote ? 'checked' : ''} onchange="setLoanOnQuote(this.checked)" style="width:18px;height:18px;accent-color:#b33a5f">
+    見積書・比較表・印刷に、デンタルローンのお支払い例を載せる</label></div>`;
+
+  h += `<div style="font-size:12px;color:#64748b;line-height:1.6">
+    ※ ${LOAN.company}「デンタルローンプラス」（固定金利・元利込定額返済）をもとにした目安です。正式な金利・ご返済額・回数は、審査後に${LOAN.company}からのご案内でご確認ください。<br>
+    ※ ご利用条件：限度額${minMan}万円〜${maxMan}万円（1万円単位・お見積書の金額まで）／毎月のご返済は3,000円以上・1,000円単位／${LOAN.minCount}回以上${LOAN.maxCount}回以内／審査があります。<br>
+    ※ 利息は実際には日割りで計算されるため、ご利用開始日などにより回数・最終回の金額が少し変わります。<br>
+    ※ 医療費控除は、ローンで治療費が医院に支払われた年の分として申告できます。ローンの利息は医療費控除の対象外です。</div>`;
+  return h;
+}
+
+function renderPrintView(total, count, refund, loan, loanPlan) {
   const dateStr = planDate ? planDate.replace(/-/g, '/').replace(/^(\d{4})\/(\d{1,2})\/(\d{1,2})$/, (m,y,mo,d) => `${y}年${parseInt(mo)}月${parseInt(d)}日`) : '';
   const taxExcl = Math.round(total / 1.1);
   const tax = total - taxExcl;
@@ -1123,6 +1546,16 @@ function renderPrintView(total, count, refund) {
         <tr class="sum-row"><td colspan="3" style="text-align:right">消費税（10%）</td><td class="num">¥${fmt(tax)}</td></tr>
         <tr class="total-row"><td colspan="3" style="text-align:right">税込み合計</td><td class="num">¥${fmt(total)}</td></tr>
       </tbody></table></div></div>`;
+
+  if (loanOnQuote && loanPlan) {
+    const parts = [];
+    if (loan.down > 0) parts.push('頭金 ¥' + fmt(loan.down));
+    parts.push('ご利用額 ¥' + fmt(loan.principal), '最終回 ¥' + fmt(loanPlan.last), '利息 ¥' + fmt(loanPlan.fee), 'ご返済総額 ¥' + fmt(loanPlan.total));
+    pe += `<div class="pe-loan"><h3>お支払い方法の例：デンタルローン（${LOAN.company}）<span>※ 審査があります</span></h3>
+      <div class="pe-loan-main">${loanPlan.n}回払い　月々 <b>¥${fmt(loanPlan.monthly)}</b>　<span style="font-size:9px">（年利${fmtRate(loanRate)}で試算）</span></div>
+      <div class="pe-loan-sub">${parts.join('　／　')}</div>
+      <div class="pe-loan-sub" style="color:#64748b">※ 金利は審査により決まります（年${LOAN_RATE_RANGE}。審査結果によってはこれを超える場合があります）。金額・回数は目安です。</div></div>`;
+  }
 
   if (memo) pe += `<div><div class="pe-memo-label">備考</div><div class="pe-memo">${esc(memo).replace(/\n/g,'<br>')}</div></div>`;
 
@@ -1185,7 +1618,30 @@ function renderPrintViewCompare() {
   });
   pe += '</tr>';
 
+  if (loanOnQuote) {
+    pe += `<tr class="compare-loan"><td style="font-weight:600;color:#9f3657">デンタルローン 月々の目安<br><span style="font-size:8px;font-weight:400">${LOAN.company}・年利${fmtRate(loanRate)}で試算</span></td>`;
+    PLANS.forEach(plan => {
+      const pl = getLoanSummary(planItems[plan.id]);
+      pe += (pl.eligible && pl.sel)
+        ? `<td style="color:#c2416a;font-weight:700">¥${fmt(pl.sel.monthly)}<br><span style="font-size:8px;font-weight:400;color:#9f3657">${pl.sel.n}回払い・総額 ¥${fmt(pl.sel.total + pl.down)}</span></td>`
+        : `<td style="color:#ccc">—</td>`;
+    });
+    pe += '</tr>';
+  }
+
   pe += '</tbody></table>';
+
+  const pd = loanOnQuote ? getPlanLoanDiff() : null;
+  if (pd) {
+    pe += `<div class="pe-diff"><h3>プランの差を「月々」で見ると（${pd.all ? '3プランとも' : 'どちらも'}同じ ${pd.n}回くらいでそろえた場合）</h3>`;
+    pd.pairs.forEach(p => {
+      pe += `<div class="pe-diff-row"><span>${p.from.plan.label} → ${p.to.plan.label}（月々 ¥${fmt(p.from.monthly)} → ¥${fmt(p.to.monthly)}）</span><span><b>月々 ＋¥${fmt(p.dMonthly)}</b>　総額の差 ¥${fmt(p.dTotal)}</span></div>`;
+      const pt = planPeriodText(p);
+      if (pt) pe += `<div style="font-size:8.5px;color:#9f3657;padding-left:8px">↳ ${pt}</div>`;
+    });
+    pe += `</div>`;
+  }
+  if (loanOnQuote && PLANS.some(plan => { const pl = getLoanSummary(planItems[plan.id]); return pl.eligible && pl.sel; })) pe += `<div style="font-size:8.5px;color:#64748b;margin:-4px 0 6px">※ デンタルローンの金利は審査により決まります（年${LOAN_RATE_RANGE}。審査結果によってはこれを超える場合があります）。金額・回数は目安です。</div>`;
 
   // Show memos for each plan
   PLANS.forEach(plan => {
